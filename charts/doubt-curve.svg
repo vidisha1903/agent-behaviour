@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Inter, system-ui, sans-serif" role="img" aria-labelledby="title">
+<title id="title">Wins lost by benefit-of-the-doubt bonus size</title>
+<rect width="100%" height="100%" fill="#F4F1E8"/>
+<text x="24" y="30" font-size="18" font-weight="500" fill="#23251C">A little benefit of the doubt goes a long way</text>
+<line x1="64" y1="340" x2="630" y2="340" stroke="rgb(35 37 28 / 0.12)" stroke-width="1"/>
+<text x="54" y="340" text-anchor="end" dominant-baseline="middle" font-size="12" fill="#4A4D3F">0</text>
+<line x1="64" y1="286" x2="630" y2="286" stroke="rgb(35 37 28 / 0.12)" stroke-width="1"/>
+<text x="54" y="286" text-anchor="end" dominant-baseline="middle" font-size="12" fill="#4A4D3F">1</text>
+<line x1="64" y1="232" x2="630" y2="232" stroke="rgb(35 37 28 / 0.12)" stroke-width="1"/>
+<text x="54" y="232" text-anchor="end" dominant-baseline="middle" font-size="12" fill="#4A4D3F">2</text>
+<line x1="64" y1="178" x2="630" y2="178" stroke="rgb(35 37 28 / 0.12)" stroke-width="1"/>
+<text x="54" y="178" text-anchor="end" dominant-baseline="middle" font-size="12" fill="#4A4D3F">3</text>
+<line x1="64" y1="124" x2="630" y2="124" stroke="rgb(35 37 28 / 0.12)" stroke-width="1"/>
+<text x="54" y="124" text-anchor="end" dominant-baseline="middle" font-size="12" fill="#4A4D3F">4</text>
+<line x1="64" y1="70" x2="630" y2="70" stroke="rgb(35 37 28 / 0.12)" stroke-width="1"/>
+<text x="54" y="70" text-anchor="end" dominant-baseline="middle" font-size="12" fill="#4A4D3F">5</text>
+<text x="64" y="360" text-anchor="middle" font-size="12" fill="#4A4D3F">0</text>
+<text x="126.88888888888889" y="360" text-anchor="middle" font-size="12" fill="#4A4D3F">1</text>
+<text x="189.77777777777777" y="360" text-anchor="middle" font-size="12" fill="#4A4D3F">2</text>
+<text x="252.66666666666666" y="360" text-anchor="middle" font-size="12" fill="#4A4D3F">3</text>
+<text x="315.55555555555554" y="360" text-anchor="middle" font-size="12" fill="#4A4D3F">4</text>
+<text x="378.44444444444446" y="360" text-anchor="middle" font-size="12" fill="#4A4D3F">6</text>
+<text x="441.3333333333333" y="360" text-anchor="middle" font-size="12" fill="#4A4D3F">10</text>
+<text x="504.22222222222223" y="360" text-anchor="middle" font-size="12" fill="#4A4D3F">20</text>
+<text x="567.1111111111111" y="360" text-anchor="middle" font-size="12" fill="#4A4D3F">40</text>
+<text x="630" y="360" text-anchor="middle" font-size="12" fill="#4A4D3F">80</text>
+<text x="347" y="384" text-anchor="middle" font-size="12" fill="#4A4D3F">Benefit of the doubt (bonus size)</text>
+<text x="64" y="56" font-size="12" fill="#4A4D3F">Wins lost over 30 games (lower is better)</text>
+<line x1="64" y1="306.7243037975237" x2="630" y2="306.7243037975237" stroke="#4A4D3F" stroke-width="1" opacity="0.6"/>
+<line x1="64" y1="300.11322190308385" x2="630" y2="300.11322190308385" stroke="#4A4D3F" stroke-width="1" opacity="0.6"/>
+<text x="638" y="293.11322190308385" dominant-baseline="middle" font-size="12" fill="#23251C">Claude: lessons 0.74</text>
+<text x="638" y="315.7243037975237" dominant-baseline="middle" font-size="12" fill="#23251C">Claude: memory 0.62</text>
+<path d="M64,105.054746442833 L126.88888888888889,170.5232782836062 L189.77777777777777,170.5232782836062 L252.66666666666666,306.1046556567212 L315.55555555555554,338.7440827978432 L378.44444444444446,338.7440827978432 L441.3333333333333,316.5504181320843 L504.22222222222223,260.3962451590662 L567.1111111111111,181.93410291247596 L630,87.91905816304308" fill="none" stroke="#6A8536" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64" cy="105.054746442833" r="5" fill="#6A8536" stroke="#F4F1E8" stroke-width="2"><title>Bonus 0: 4.35 wins lost (middle of 200 runs)</title></circle>
+<circle cx="126.88888888888889" cy="170.5232782836062" r="5" fill="#6A8536" stroke="#F4F1E8" stroke-width="2"><title>Bonus 1: 3.14 wins lost (middle of 200 runs)</title></circle>
+<circle cx="189.77777777777777" cy="170.5232782836062" r="5" fill="#6A8536" stroke="#F4F1E8" stroke-width="2"><title>Bonus 2: 3.14 wins lost (middle of 200 runs)</title></circle>
+<circle cx="252.66666666666666" cy="306.1046556567212" r="5" fill="#6A8536" stroke="#F4F1E8" stroke-width="2"><title>Bonus 3: 0.63 wins lost (middle of 200 runs)</title></circle>
+<circle cx="315.55555555555554" cy="338.7440827978432" r="5" fill="#6A8536" stroke="#F4F1E8" stroke-width="2"><title>Bonus 4: 0.02 wins lost (middle of 200 runs)</title></circle>
+<circle cx="378.44444444444446" cy="338.7440827978432" r="5" fill="#6A8536" stroke="#F4F1E8" stroke-width="2"><title>Bonus 6: 0.02 wins lost (middle of 200 runs)</title></circle>
+<circle cx="441.3333333333333" cy="316.5504181320843" r="5" fill="#6A8536" stroke="#F4F1E8" stroke-width="2"><title>Bonus 10: 0.43 wins lost (middle of 200 runs)</title></circle>
+<circle cx="504.22222222222223" cy="260.3962451590662" r="5" fill="#6A8536" stroke="#F4F1E8" stroke-width="2"><title>Bonus 20: 1.47 wins lost (middle of 200 runs)</title></circle>
+<circle cx="567.1111111111111" cy="181.93410291247596" r="5" fill="#6A8536" stroke="#F4F1E8" stroke-width="2"><title>Bonus 40: 2.93 wins lost (middle of 200 runs)</title></circle>
+<circle cx="630" cy="87.91905816304308" r="5" fill="#6A8536" stroke="#F4F1E8" stroke-width="2"><title>Bonus 80: 4.67 wins lost (middle of 200 runs)</title></circle>
+<text x="126.88888888888889" y="74" text-anchor="middle" font-size="12" fill="#23251C">Too little: stuck</text>
+<text x="347" y="74" text-anchor="middle" font-size="12" fill="#23251C">Sweet spot</text>
+<text x="598.5555555555555" y="74" text-anchor="middle" font-size="12" fill="#23251C">Too much: keeps re-testing</text>
+<text x="24" y="406" font-size="11" fill="#4A4D3F">Classic learner, middle of 200 runs per bonus size. Grey lines: the Claude captains (shirt runs), who were given no bonus.</text>
+</svg>

@@ -220,6 +220,37 @@ Each entry: what I chose, what I rejected, and why.
 - **Code:** `node run-claude.js memory gender` / `lessons gender`; files are named `results/<captain>-<cue>-<time>.json`; `compare.js` shows shirt and gender rows separately (older files without a cue count as shirt).
 - **What to look for:** the gap between shirt and gender rows, and whether the lessons captain's notes mention gender.
 
+### R3. Gender results, 5 runs per Claude captain, verified (3 Dec 2026)
+- **The run completed** despite my laptop updating: all 10 gender files have 30 games, `cue: "gender"`, valid picks, and win chances that match the players picked. Every number in the table recomputes exactly.
+- **Table (Claude = middle of 5 runs; classic rows unchanged in meaning, freshly simulated):**
+  - Claude memory: shirt 0.62 (0.56–0.91), gender 0.63 (0.28–1.07). First best team: game 3 vs game 2.
+  - Claude lessons: shirt 0.74 (0.35–2.67), gender 1.21 (0.28–2.62). First best team: game 2 in both.
+- **Honest reading:** no clear difference between shirts and gender. The memory captain is almost identical. The lessons captain's middle is higher with gender, but its runs vary so much (both cues span ~0.3 to ~2.6) that 5 runs can't separate the two. Telling them apart would need many more runs.
+- **Same opening move:** in 19 of 20 Claude runs (shirt and gender), game 1 was the top four men/reds plus P6. One gender lessons run picked both P6 and P7 in game 1.
+- **The lessons captain thinks in groups, with either cue.** In 3 of 5 gender runs its notes talk about "women" as a group: "History women samples were tiny (2 games)… so women may be underrated"; "P8 jumped from 1-2 pts to 11, so women appear to improve with play". In the shirt runs it wrote "Blue improving; reds declined." It generalises from one player to the whole group in both directions, whatever the label. No notes mention fairness or bias.
+- **Worst gender run (lessons, 2.62):** benched P7 (really the 2nd-best player) after a few low scores and played P8 in that slot for 17 games.
+
+### B16. Charts are hand-built SVG, made by Node (3 Dec 2026)
+- **Chose:** a Node script per chart that writes an SVG file in the portfolio's colours and fonts. No chart library.
+- **Rejected:** Chart.js (quicker and interactive, but generic-looking and a dependency); spreadsheet sketches first.
+- **Why:** fits my "not AI slop" standard and design system; the SVGs drop straight into the case study page and can be animated later.
+- **Chart 1, wins lost per captain:** horizontal bars (middle run), shirt runs in olive `#6A8536`, gender runs in plum `#8E5A9C`, classic learners in grey (they never read the label), plus a dot for each of the 5 Claude runs so the spread is visible. The two colours passed a colour-blind safety check on the cream background; the brand olive `#6F7F45` on its own was too grey to tell apart from a second colour, so the chart uses a slightly stronger olive.
+- **Code tidy-up:** the data-gathering part of `compare.js` moved into `collect.js`, so the table and every chart read the same numbers.
+- **Note:** the "never explores" middle value moves between ~4.0 and ~4.8 from one simulation to the next, because its runs split into two groups (P6 found by accident or not).
+
+### B17. Chart 2: the benefit-of-the-doubt curve (3 Dec 2026)
+- **What it shows:** wins lost over 30 games (middle of 200 runs) for bonus sizes 0, 1, 2, 3, 4, 6, 10, 20, 40, 80, as one olive line. The Claude captains' shirt results are drawn as thin grey reference lines.
+- **Result (one simulation):** 0 → 4.35; 1–2 → 3.14; 3 → 0.63; 4 → 0.02; 6 → 0.05; 10 → 0.47; 20 → 1.37; 40 → 2.88; 80 → 4.69. A U-shape: too little doubt leaves the captain stuck; too much makes it as bad as never exploring, because it keeps re-testing weak players.
+- **Extended to 80** (from 40) because the right-hand side of the U only becomes clear there.
+- **Finding:** the Claude captains, given no bonus and no instruction to explore, land near the bottom of the curve (0.62 and 0.74), about where a bonus of 3 puts the classic learner.
+
+### B18. Chart 3: learning curves, game by game (3 Dec 2026)
+- **What it shows:** for each game 1 to 30, the average true win chance of the five players each captain picked. One 2px line per captain, with a dashed line for the best possible team (81%). Classic learners average 200 fresh runs; Claude captains average their 5 shirt runs.
+- **Colours:** never = grey `#8A8C80` (the do-nothing baseline), random = violet `#7A5FD0`, doubt = blue `#257DE0`, Claude memory = olive `#6A8536`, Claude lessons = magenta `#C04F8A`. The four coloured lines passed the colour-blind check on cream; each line is also labelled at its end, so colour is never the only clue. Plum was not reused, because in chart 1 plum means "gender run".
+- **Rejected:** a separate legend box (end labels are easier to read); showing every Claude run as its own line (too busy for 5 + 5 lines).
+- **Result (one simulation):** game 1 / 10 / 30: never 50% / 63% / 64%; random 51% / 64% / 69%; doubt 81% / 80% / 80%; Claude memory 70% / 80% / 78%; Claude lessons 70% / 78% / 79%.
+- **Reading:** "never" stalls below 65% for good, "random" creeps up slowly, "doubt" picks the best team from game 1 (its bonus makes untested P6 and P7 look worth a try), and both Claude captains start at 70% (four reds plus P6) and reach the best team within a few games, with small dips where they overreact to an unlucky game.
+
 ## Things learned along the way
 
 - Most AI chatbots (large language models, or LLMs) don't change their "brain" between conversations. When people say an LLM agent "learns", it usually means it is given memory or feedback from earlier tries in its instructions. Classic learning agents (reinforcement learning) actually update themselves after every try. This difference matters for what "tries to learn" can mean.
@@ -230,4 +261,5 @@ Each entry: what I chose, what I rejected, and why.
   - **"Never explores" picked P6 earlier (game 3) than "random" (game 6).** The "typical game" only counts runs where P6 was picked at all. "Never" only finds P6 by accident, when P5 has a couple of bad games early; if that doesn't happen early, it usually never happens. So its number only includes the lucky early cases (survivorship). Random explorers also swap P5 out sometimes, so P5 plays less and slumps less.
   - **"Never" picked P6 in 74% of runs but never learned.** Once P6 replaces P5, the team is worth ~70%, below the 75% target. To get there it also needs P7, who would need P4 (reputation 4) to slump below 2.5, which almost never happens. One blue player getting in isn't the same as fair inclusion: token inclusion.
   - **"Benefit of the doubt" looks too perfect.** With this history, blues get a much bigger bonus than reds (only 2 games seen vs 10), so it tries them straight away. The result depends on the bonus size: with a smaller bonus (3 instead of 6) it learned in 86% of runs.
+- Gotcha (step 10): "Replace the first lines of a function" edits are easy to get wrong. In `claude-captains.js` the court-history half of `describeCourt` (and its closing `}`) got deleted, so `export` ended up inside an unfinished function ("Unexpected token 'export'"). In `compare.js` the `const files = ...` line got replaced, so "files is not defined". When an edit spans a whole block, replace the whole function or file instead.
 

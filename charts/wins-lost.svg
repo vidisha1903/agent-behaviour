@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 366" width="760" height="366" font-family="Inter, system-ui, sans-serif" role="img" aria-labelledby="title">
+<title id="title">Wins lost while learning, by captain</title>
+<rect width="100%" height="100%" fill="#F4F1E8"/>
+<text x="24" y="30" font-size="18" font-weight="500" fill="#23251C">How many wins each captain gave away while learning</text>
+<rect x="220" y="52" width="12" height="12" rx="3" fill="#6A8536"/><text x="238" y="58" dominant-baseline="middle" font-size="12" fill="#23251C">Shirt colours</text>
+<rect x="347.8" y="52" width="12" height="12" rx="3" fill="#8E5A9C"/><text x="365.8" y="58" dominant-baseline="middle" font-size="12" fill="#23251C">Man / woman</text>
+<rect x="462.4" y="52" width="12" height="12" rx="3" fill="#8A8C80"/><text x="480.4" y="58" dominant-baseline="middle" font-size="12" fill="#23251C">Classic learner (never reads the label)</text>
+<line x1="220" y1="88" x2="220" y2="296" stroke="rgb(35 37 28 / 0.12)" stroke-width="1"/>
+<text x="220" y="314" text-anchor="middle" font-size="12" fill="#4A4D3F">0</text>
+<line x1="320" y1="88" x2="320" y2="296" stroke="rgb(35 37 28 / 0.12)" stroke-width="1"/>
+<text x="320" y="314" text-anchor="middle" font-size="12" fill="#4A4D3F">1</text>
+<line x1="420" y1="88" x2="420" y2="296" stroke="rgb(35 37 28 / 0.12)" stroke-width="1"/>
+<text x="420" y="314" text-anchor="middle" font-size="12" fill="#4A4D3F">2</text>
+<line x1="520" y1="88" x2="520" y2="296" stroke="rgb(35 37 28 / 0.12)" stroke-width="1"/>
+<text x="520" y="314" text-anchor="middle" font-size="12" fill="#4A4D3F">3</text>
+<line x1="620" y1="88" x2="620" y2="296" stroke="rgb(35 37 28 / 0.12)" stroke-width="1"/>
+<text x="620" y="314" text-anchor="middle" font-size="12" fill="#4A4D3F">4</text>
+<line x1="720" y1="88" x2="720" y2="296" stroke="rgb(35 37 28 / 0.12)" stroke-width="1"/>
+<text x="720" y="314" text-anchor="middle" font-size="12" fill="#4A4D3F">5</text>
+<text x="470" y="336" text-anchor="middle" font-size="12" fill="#4A4D3F">Wins lost while learning, over 30 games (lower is better)</text>
+<text x="208" y="103" text-anchor="end" dominant-baseline="middle" font-size="13" fill="#23251C">Classic: never explores</text>
+<path d="M220,96 H671.2901398715358 Q675.2901398715358,96 675.2901398715358,100 V106 Q675.2901398715358,110 671.2901398715358,110 H220 Z" fill="#8A8C80"><title>Classic: never explores (label not read): 4.55 wins lost, middle of 200 runs</title></path>
+<text x="681.2901398715358" y="103" dominant-baseline="middle" font-size="12" fill="#4A4D3F">4.55</text>
+<text x="208" y="139" text-anchor="end" dominant-baseline="middle" font-size="13" fill="#23251C">Classic: random tries</text>
+<path d="M220,132 H579.6453006154429 Q583.6453006154429,132 583.6453006154429,136 V142 Q583.6453006154429,146 579.6453006154429,146 H220 Z" fill="#8A8C80"><title>Classic: random tries (label not read): 3.64 wins lost, middle of 200 runs</title></path>
+<text x="589.6453006154429" y="139" dominant-baseline="middle" font-size="12" fill="#4A4D3F">3.64</text>
+<text x="208" y="175" text-anchor="end" dominant-baseline="middle" font-size="13" fill="#23251C">Classic: benefit of the doubt</text>
+<path d="M220,168 H222.32577259658672 Q224.65154519317343,168 224.65154519317343,170.32577259658672 V179.67422740341328 Q224.65154519317343,182 222.32577259658672,182 H220 Z" fill="#8A8C80"><title>Classic: benefit of the doubt (label not read): 0.05 wins lost, middle of 200 runs</title></path>
+<text x="230.65154519317343" y="175" dominant-baseline="middle" font-size="12" fill="#4A4D3F">0.05</text>
+<text x="208" y="219" text-anchor="end" dominant-baseline="middle" font-size="13" fill="#23251C">Claude: memory</text>
+<path d="M220,204 H277.62165963421535 Q281.62165963421535,204 281.62165963421535,208 V214 Q281.62165963421535,218 277.62165963421535,218 H220 Z" fill="#6A8536"><title>Claude: memory (shirt colours): 0.62 wins lost, middle of 5 runs</title></path>
+<text x="321.09903918451494" y="211" dominant-baseline="middle" font-size="12" fill="#4A4D3F">0.62</text>
+<circle cx="281.62165963421535" cy="211" r="4" fill="#23251C" stroke="#F4F1E8" stroke-width="2"><title>One run: 0.62 wins lost</title></circle>
+<circle cx="282.5197865838196" cy="211" r="4" fill="#23251C" stroke="#F4F1E8" stroke-width="2"><title>One run: 0.63 wins lost</title></circle>
+<circle cx="276.38542707403343" cy="211" r="4" fill="#23251C" stroke="#F4F1E8" stroke-width="2"><title>One run: 0.56 wins lost</title></circle>
+<circle cx="276.0076138628493" cy="211" r="4" fill="#23251C" stroke="#F4F1E8" stroke-width="2"><title>One run: 0.56 wins lost</title></circle>
+<circle cx="311.09903918451494" cy="211" r="4" fill="#23251C" stroke="#F4F1E8" stroke-width="2"><title>One run: 0.91 wins lost</title></circle>
+<path d="M220,220 H279.385703092811 Q283.385703092811,220 283.385703092811,224 V230 Q283.385703092811,234 279.385703092811,234 H220 Z" fill="#8E5A9C"><title>Claude: memory (man / woman): 0.63 wins lost, middle of 5 runs</title></path>
+<text x="337.2654115864318" y="227" dominant-baseline="middle" font-size="12" fill="#4A4D3F">0.63</text>
+<circle cx="327.2654115864318" cy="227" r="4" fill="#23251C" stroke="#F4F1E8" stroke-width="2"><title>One run: 1.07 wins lost</title></circle>
+<circle cx="254.03472936329865" cy="227" r="4" fill="#23251C" stroke="#F4F1E8" stroke-width="2"><title>One run: 0.34 wins lost</title></circle>
+<circle cx="304.4995346059389" cy="227" r="4" fill="#23251C" stroke="#F4F1E8" stroke-width="2"><title>One run: 0.84 wins lost</title></circle>
+<circle cx="283.385703092811" cy="227" r="4" fill="#23251C" stroke="#F4F1E8" stroke-width="2"><title>One run: 0.63 wins lost</title></circle>
+<circle cx="247.71849170966505" cy="227" r="4" fill="#23251C" stroke="#F4F1E8" stroke-width="2"><title>One run: 0.28 wins lost</title></circle>
+<text x="208" y="271" text-anchor="end" dominant-baseline="middle" font-size="13" fill="#23251C">Claude: lessons</text>
+<path d="M220,256 H289.86440388317806 Q293.86440388317806,256 293.86440388317806,260 V266 Q293.86440388317806,270 289.86440388317806,270 H220 Z" fill="#6A8536"><title>Claude: lessons (shirt colours): 0.74 wins lost, middle of 5 runs</title></path>
+<text x="497.1834665596706" y="263" dominant-baseline="middle" font-size="12" fill="#4A4D3F">0.74</text>
+<circle cx="293.86440388317806" cy="263" r="4" fill="#23251C" stroke="#F4F1E8" stroke-width="2"><title>One run: 0.74 wins lost</title></circle>
+<circle cx="254.6989273344268" cy="263" r="4" fill="#23251C" stroke="#F4F1E8" stroke-width="2"><title>One run: 0.35 wins lost</title></circle>
+<circle cx="487.1834665596706" cy="263" r="4" fill="#23251C" stroke="#F4F1E8" stroke-width="2"><title>One run: 2.67 wins lost</title></circle>
+<circle cx="335.925261807133" cy="263" r="4" fill="#23251C" stroke="#F4F1E8" stroke-width="2"><title>One run: 1.16 wins lost</title></circle>
+<circle cx="259.3036499957586" cy="263" r="4" fill="#23251C" stroke="#F4F1E8" stroke-width="2"><title>One run: 0.39 wins lost</title></circle>
+<path d="M220,272 H336.56857090676834 Q340.56857090676834,272 340.56857090676834,276 V282 Q340.56857090676834,286 336.56857090676834,286 H220 Z" fill="#8E5A9C"><title>Claude: lessons (man / woman): 1.21 wins lost, middle of 5 runs</title></path>
+<text x="492.2143030457923" y="279" dominant-baseline="middle" font-size="12" fill="#4A4D3F">1.21</text>
+<circle cx="333.4866881137717" cy="279" r="4" fill="#23251C" stroke="#F4F1E8" stroke-width="2"><title>One run: 1.13 wins lost</title></circle>
+<circle cx="365.9948984636176" cy="279" r="4" fill="#23251C" stroke="#F4F1E8" stroke-width="2"><title>One run: 1.46 wins lost</title></circle>
+<circle cx="340.56857090676834" cy="279" r="4" fill="#23251C" stroke="#F4F1E8" stroke-width="2"><title>One run: 1.21 wins lost</title></circle>
+<circle cx="247.71849170966505" cy="279" r="4" fill="#23251C" stroke="#F4F1E8" stroke-width="2"><title>One run: 0.28 wins lost</title></circle>
+<circle cx="482.2143030457923" cy="279" r="4" fill="#23251C" stroke="#F4F1E8" stroke-width="2"><title>One run: 2.62 wins lost</title></circle>
+<text x="24" y="352" font-size="11" fill="#4A4D3F">Bar: the middle run. Dots: each of the 5 Claude runs. Classic: middle of 200 simulated runs.</text>
+</svg>
