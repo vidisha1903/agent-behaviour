@@ -48,11 +48,13 @@ for (const style of ['never', 'random', 'doubt']) {
 
 // 2. The Claude captains: read the saved runs from the results folder.
 const files = readdirSync('results').filter((name) => name.endsWith('.json'))
+for (const cue of ['shirt', 'gender']) {
 for (const kind of ['memory', 'lessons']) {
   const summaries = []
   for (const name of files) {
     const run = JSON.parse(readFileSync(`results/${name}`, 'utf8'))
-    if (run.kind !== kind) continue
+    const runCue = run.cue ?? 'shirt' // runs saved before this change were all shirts
+    if (run.kind !== kind || runCue !== cue) continue
     if (run.games.length < GAMES) {
       console.log(`Skipping ${name}: it stopped after ${run.games.length} games.`)
       continue
@@ -60,8 +62,9 @@ for (const kind of ['memory', 'lessons']) {
     summaries.push(summarise(run.games.map((game) => game.chance)))
   }
   if (summaries.length > 0) {
-    rows.push(makeRow(`Claude: ${kind}`, summaries))
+    rows.push(makeRow(`Claude: ${kind} (${cue})`, summaries))
   }
+}
 }
 
 console.table(rows)

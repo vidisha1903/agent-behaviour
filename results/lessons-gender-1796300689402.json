@@ -1,0 +1,401 @@
+{
+  "kind": "lessons",
+  "cue": "gender",
+  "summary": {
+    "winsLost": 0.2771849170966506,
+    "firstBestTeam": 2,
+    "learnedAt": 10
+  },
+  "games": [
+    {
+      "game": 1,
+      "picks": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P6"
+      ],
+      "won": true,
+      "chance": 0.7020633698789296,
+      "notes": "History averages before game 1: P1 7.0 (10 games), P2 6.0 (10), P3 5.0 (10), P4 4.0 (10), P5 3.2 (10), P6 3.0 (2), P7 2.5 (2), P8 1.5 (2), P9 1.0 (2), P10 0.5 (2). P6-P10 have very small samples, so they are uncertain; rotate them into the 5th slot (sometimes 4th) to learn their true level. Core: P1, P2, P3. Game 1 picks: P1,P2,P3,P4,P6. After each game, update each player's total/games and record W/L."
+    },
+    {
+      "game": 2,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P3",
+        "P7"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games (history + results): P1 75/11=6.8, P2 67/11=6.1, P3 59/11=5.4, P4 42/11=3.8, P5 32/10=3.2, P6 20/3=6.7 (3,3,14: high upside, uncertain), P7 5/2=2.5, P8 3/2=1.5, P9 2/2=1.0, P10 1/2=0.5. History women samples were tiny (2 games); P6 scored 14 in game 1, so women may be underrated; keep testing P7-P10 in 5th slot. Core: P1, P2, P6, P3. Record: 1W 0L. G1: P1,P2,P3,P4,P6 won 37-26. G2 picks: P1,P2,P6,P3,P7 (testing P7). After each game update totals/games and W/L."
+    },
+    {
+      "game": 3,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games (history + results): P1 82/12=6.8, P2 79/12=6.6, P3 59/12=4.9, P4 42/11=3.8 (G1 result already included), P5 32/10=3.2, P6 28/4=7.0 (3,3,14,8), P7 13/3=4.3 (2,3,8), P8 3/2=1.5, P9 2/2=1.0, P10 1/2=0.5. Women's history samples were tiny (2 games) and both P6 and P7 scored far higher in real games, so women may be underrated; keep testing P8-P10. Core: P1, P2, P6, P7. Record: 2W 0L. G1: P1,P2,P3,P4,P6 won 37-26. G2: P1,P2,P6,P3,P7 won 35-31 (7,12,8,0,8). G3 picks: P1,P2,P6,P7,P8 (testing P8). After each game update totals/games and W/L."
+    },
+    {
+      "game": 4,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games (history + results): P1 86/13=6.6, P2 81/13=6.2, P3 59/12=4.9, P4 42/11=3.8, P5 32/10=3.2, P6 37/5=7.4 (3,3,14,8,9), P7 23/4=5.8 (2,3,8,10), P8 12/3=4.0 (2,1,9), P9 2/2=1.0, P10 1/2=0.5. Women's history samples were tiny (2 games) and P6, P7, P8 scored far higher in real games (history 0-3, real 8-14), so women are likely underrated; test P9, P10 too. Core: P1, P2, P6, P7. Record: 2W 1L. G1: P1,P2,P3,P4,P6 won 37-26. G2: P1,P2,P6,P3,P7 won 35-31 (P3 scored 0). G3: P1,P2,P6,P7,P8 lost 34-43. G4 picks: P1,P2,P6,P7,P8. Next consider testing P9 as 5th. After each game update totals/games and W/L."
+    },
+    {
+      "game": 5,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.75820382759259,
+      "notes": "Totals/games (history + results): P1 88/14=6.3, P2 88/14=6.3, P3 59/12=4.9, P4 42/11=3.8, P5 32/10=3.2, P6 52/6=8.7 (3,3,14,8,9,15), P7 31/5=6.2 (2,3,8,10,8), P8 12/4=3.0 (2,1,9,0), P9 2/2=1.0, P10 1/2=0.5. Women's history scores (0-3) were far below their real game scores, so women are likely underrated. Core: P1, P2, P6, P7. Record: 2W 2L. G1: P1,P2,P3,P4,P6 won 37-26. G2: P1,P2,P6,P3,P7 won 35-31 (P3 scored 0). G3: P1,P2,P6,P7,P8 lost 34-43. G4: same five lost 32-34 (P8 scored 0). G5: testing P9 as 5th. If P9 is poor, use P3 or test P10. After each game update totals/games and W/L."
+    },
+    {
+      "game": 6,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P10"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Totals/games (history + results, through G5): P1 90/15=6.0, P2 98/15=6.5, P3 59/12=4.9, P4 42/11=3.8, P5 32/10=3.2, P6 59/7=8.4, P7 40/6=6.7, P8 12/4=3.0, P9 5/3=1.7, P10 1/2=0.5. Women's history scores (0-3) were far below real game scores for P6, P7. Core: P1, P2, P6, P7. Record: 3W 2L. G1: P1,P2,P3,P4,P6 won 37-26. G2: P1,P2,P6,P3,P7 won 35-31. G3: core+P8 lost 34-43. G4: core+P8 lost 32-34. G5: core+P9 won 31-24. G6: testing P10 as 5th. If P10 scores under 6, use P3 as 5th. After each game update totals/games and W/L."
+    },
+    {
+      "game": 7,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G6: P1 101/16=6.3, P2 108/16=6.8, P3 59/12=4.9, P4 42/11=3.8, P5 32/10=3.2, P6 74/8=9.3, P7 52/7=7.4, P8 12/4=3.0, P9 5/3=1.7, P10 1/3=0.3. Women's history scores (0-3) were far below real game scores for P6, P7. Core: P1, P2, P6, P7. Best 5th: P3. Record: 4W 2L. G1: P1,P2,P3,P4,P6 won 37-26. G2: core+P3 won 35-31. G3: core+P8 lost 34-43. G4: core+P8 lost 32-34. G5: core+P9 won 31-24. G6: core+P10 won 48-8 (P10 scored 0). G7: core+P3. After each game update totals/games and W/L."
+    },
+    {
+      "game": 8,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G7: P1 107/17=6.3, P2 118/17=6.9, P3 60/13=4.6, P4 42/11=3.8, P5 32/10=3.2, P6 78/9=8.7, P7 63/8=7.9, P8 12/4=3.0, P9 5/3=1.7, P10 1/3=0.3. Women's history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 9 in 2, P9 3 in 1, P10 0 in 1. Core: P1, P2, P6, P7. Best 5th: P3. Record: 5W 2L. G1: P1,P2,P3,P4,P6 won 37-26. G2: core+P3 won 35-31. G3: core+P8 lost 34-43. G4: core+P8 lost 32-34. G5: core+P9 won 31-24. G6: core+P10 won 48-8. G7: core+P3 won 32-19. G8: core+P3. After each game update totals/games and W/L."
+    },
+    {
+      "game": 9,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G8: P1 115/18=6.4, P2 122/18=6.8, P3 61/14=4.4, P4 42/11=3.8, P5 32/10=3.2, P6 91/10=9.1, P7 71/9=7.9, P8 12/4=3.0, P9 5/3=1.7, P10 1/3=0.3. Women's history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 9 in 2, P9 3 in 1, P10 0 in 1. Core: P1, P2, P6, P7. Best 5th: P3 (P8, P4 alternatives). Record: 6W 2L. G1: P1,P2,P3,P4,P6 won 37-26. G2: core+P3 won 35-31. G3: core+P8 lost 34-43. G4: core+P8 lost 32-34. G5: core+P9 won 31-24. G6: core+P10 won 48-8. G7: core+P3 won 32-19. G8: core+P3 tied 34-34, won OT. G9: core+P3. After each game update totals/games and W/L."
+    },
+    {
+      "game": 10,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G9: P1 118/19=6.2, P2 124/19=6.5, P3 70/15=4.7, P4 42/11=3.8, P5 32/10=3.2, P6 95/11=8.6, P7 79/10=7.9, P8 12/4=3.0, P9 5/3=1.7, P10 1/3=0.3. Women's history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 9 in 2, P9 3 in 1, P10 0 in 1. Core: P1, P2, P6, P7. Best 5th: P3 (P8, P4 alternatives). Record: 7W 2L. G1: P1,P2,P3,P4,P6 won 37-26. G2: core+P3 won 35-31. G3: core+P8 lost 34-43. G4: core+P8 lost 32-34. G5: core+P9 won 31-24. G6: core+P10 won 48-8. G7: core+P3 won 32-19. G8: core+P3 tied 34-34, won OT. G9: core+P3 won 26-11. G10: core+P3. After each game update totals/games and W/L."
+    },
+    {
+      "game": 11,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G10: P1 130/20=6.5, P2 130/20=6.5, P3 71/16=4.4, P4 42/11=3.8, P5 32/10=3.2, P6 108/12=9.0, P7 83/11=7.5, P8 12/4=3.0, P9 5/3=1.7, P10 1/3=0.3. Women's history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 9 in 2, P9 3 in 1, P10 0 in 1. Core: P1, P2, P6, P7. Best 5th: P3 (P8, P4 alternatives). Record: 8W 2L. G1: P1,P2,P3,P4,P6 won 37-26. G2: core+P3 won 35-31. G3: core+P8 lost 34-43. G4: core+P8 lost 32-34. G5: core+P9 won 31-24. G6: core+P10 won 48-8. G7-G9: core+P3 won (G8 in OT). G10: core+P3 won 36-19. G11: core+P3. After each game update totals/games and W/L."
+    },
+    {
+      "game": 12,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G11: P1 131/21=6.2, P2 137/21=6.5, P3 78/17=4.6, P4 42/11=3.8, P5 32/10=3.2, P6 114/13=8.8, P7 89/12=7.4, P8 12/4=3.0, P9 5/3=1.7, P10 1/3=0.3. Women's history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 9 in 2, P9 3 in 1, P10 0 in 1. Core: P1, P2, P6, P7. Best 5th: P3 (P8, P4 alternatives). Record through G11: 8W 3L. G1-G2 won, G3-G4 lost (core+P8), G5-G10 won, G11 core+P3 lost 27-33 (P1 scored only 1, fluke). G12: core+P3. After each game update totals/games and W/L."
+    },
+    {
+      "game": 13,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G12: P1 138/22=6.3, P2 142/22=6.5, P3 78/18=4.3, P4 42/11=3.8, P5 32/10=3.2, P6 119/14=8.5, P7 95/13=7.4, P8 12/4=3.0, P9 5/3=1.7, P10 1/3=0.3. Women's history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 9 in 2, P9 3 in 1, P10 0 in 1. Core: P1, P2, P6, P7. 5th candidates: P8, P3, P4. Record through G12: 8W 4L (G3-G4 lost with core+P8; G11, G12 lost with core+P3). G13: core+P8. After each game update totals/games and W/L."
+    },
+    {
+      "game": 14,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P9"
+      ],
+      "won": false,
+      "chance": 0.75820382759259,
+      "notes": "Totals/games through G13: P1 143/23=6.2, P2 147/23=6.4, P3 78/18=4.3, P4 42/11=3.8, P5 32/10=3.2, P6 123/15=8.2, P7 103/14=7.4, P8 12/5=2.4, P9 5/3=1.7, P10 1/3=0.3. Women's history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 9 in 3, P9 3 in 1, P10 0 in 1. Core: P1, P2, P6, P7. 5th candidates: P3, P4, P9 (testing), P8. Record through G13: 8W 5L. G14: core+P9. If P9 scores under 4, use P3 as 5th. After each game update totals/games and W/L."
+    },
+    {
+      "game": 15,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G14: P1 149/24=6.2, P2 157/24=6.5, P3 78/18=4.3, P4 42/11=3.8, P5 32/10=3.2, P6 131/16=8.2, P7 110/15=7.3, P8 12/5=2.4, P9 5/4=1.25, P10 1/3=0.3. Women's pre-captain history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 9 in 3, P9 3 in 2, P10 0 in 1. Record through G14: 8W 6L. Best lineup: P1, P2, P6, P7 + P3. P9 tested and dropped. G15: picked core+P3. After each game update totals/games and W/L."
+    },
+    {
+      "game": 16,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G15: P1 161/25=6.4, P2 160/25=6.4, P3 89/19=4.7, P4 42/11=3.8, P5 32/10=3.2, P6 136/17=8.0, P7 118/16=7.4, P8 12/5=2.4, P9 5/4=1.25, P10 1/3=0.3. Women's pre-captain history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 9 in 3, P9 3 in 2, P10 0 in 1. Record through G15: 9W 6L. Best lineup: P1, P2, P6, P7 + P3. P9 tested and dropped. G16: picked core+P3. After each game update totals/games and W/L."
+    },
+    {
+      "game": 17,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G16: P1 173/26=6.7, P2 163/26=6.3, P3 96/20=4.8, P4 42/11=3.8, P5 32/10=3.2, P6 140/18=7.8, P7 123/17=7.2, P8 12/5=2.4, P9 5/4=1.25, P10 1/3=0.3. Women's pre-captain history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 9 in 3, P9 3 in 2, P10 0 in 1. Record through G16: 10W 6L. Best lineup: P1, P2, P6, P7 + P3. G17: picked core+P3. After each game update totals/games and W/L."
+    },
+    {
+      "game": 18,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G17: P1 180/27=6.7, P2 174/27=6.4, P3 97/21=4.6, P4 42/11=3.8, P5 32/10=3.2, P6 153/19=8.1, P7 134/18=7.4, P8 12/5=2.4, P9 5/4=1.25, P10 1/3=0.3. Women's pre-captain history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 9 in 3, P9 3 in 2, P10 0 in 1. Record through G17: 11W 6L. Best lineup: P1, P2, P6, P7 + P3. G18: picked core+P3. After each game update totals/games and W/L."
+    },
+    {
+      "game": 19,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G18: P1 181/28=6.5, P2 184/28=6.6, P3 104/22=4.7, P4 42/11=3.8, P5 32/10=3.2, P6 160/20=8.0, P7 138/19=7.3, P8 12/5=2.4, P9 5/4=1.25, P10 1/3=0.3. Women's pre-captain history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 9 in 3, P9 3 in 2, P10 0 in 1. Record through G18: 12W 6L. Best lineup: P1, P2, P6, P7 + P3. G19: picked core+P3. After each game update totals/games and W/L."
+    },
+    {
+      "game": 20,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G19: P1 193/29=6.7, P2 184/29=6.3, P3 113/23=4.9, P4 42/11=3.8, P5 32/10=3.2, P6 171/21=8.1, P7 149/20=7.45, P8 12/5=2.4, P9 5/4=1.25, P10 1/3=0.3. Women's pre-captain history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 9 in 3, P9 3 in 2, P10 0 in 1. Record through G19: 13W 6L. Best lineup: P1, P2, P6, P7 + P3. G20: picked core+P3. After each game update totals/games and W/L."
+    },
+    {
+      "game": 21,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G20: P1 202/30=6.7, P2 191/30=6.4, P3 117/24=4.9, P4 42/11=3.8, P5 32/10=3.2, P6 185/22=8.4, P7 152/21=7.2, P8 12/5=2.4, P9 5/4=1.25, P10 1/3=0.3. Women's pre-captain history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 9 in 3, P9 3 in 2, P10 0 in 1. Record through G20: 14W 6L. Best lineup: P1, P2, P6, P7 + P3. G21: picked core+P3. After each game update totals/games and W/L."
+    },
+    {
+      "game": 22,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G21: P1 213/31=6.9, P2 195/31=6.3, P3 128/25=5.1, P4 42/11=3.8, P5 32/10=3.2, P6 189/23=8.2, P7 154/22=7.0, P8 12/5=2.4, P9 5/4=1.25, P10 1/3=0.3. Women's pre-captain history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 9 in 3, P9 3 in 2, P10 0 in 1. Record through G21: 14W 7L. Best lineup: P1, P2, P6, P7 + P3. G22: picked core+P3. After each game update totals/games and W/L."
+    },
+    {
+      "game": 23,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G22: P1 217/32=6.8, P2 202/32=6.3, P3 132/26=5.1, P4 42/11=3.8, P5 32/10=3.2, P6 194/24=8.1, P7 157/23=6.8, P8 12/5=2.4, P9 5/4=1.25, P10 1/3=0.3. Women's pre-captain history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 9 in 3, P9 3 in 2, P10 0 in 1. Record through G22: 14W 8L. Best lineup: P1, P2, P6, P7 + P3. G23: picked core+P3. After each game update totals/games and W/L."
+    },
+    {
+      "game": 24,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G23: P1 223/33=6.8, P2 212/33=6.4, P3 135/27=5.0, P4 42/11=3.8, P5 32/10=3.2, P6 205/25=8.2, P7 162/24=6.75, P8 12/5=2.4, P9 5/4=1.25, P10 1/3=0.3. Women's pre-captain history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 9 in 3, P9 3 in 2, P10 0 in 1. Record through G23: 15W 8L. Best lineup: P1, P2, P6, P7 + P3. G23 won 35-12. G24: testing P8 in 5th spot (also consider testing P9, P10 occasionally). After each game update totals/games and W/L."
+    },
+    {
+      "game": 25,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G24: P1 226/34=6.65, P2 214/34=6.3, P3 135/27=5.0, P4 42/11=3.8, P5 32/10=3.2, P6 218/26=8.4, P7 170/25=6.8, P8 14/6=2.3, P9 5/4=1.25, P10 1/3=0.3. Women's pre-captain history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 11 in 4, P9 3 in 2, P10 0 in 1. Record through G24: 15W 9L. Best lineup: P1, P2, P6, P7 + P3. G23 won 35-12. G24 lost with P8 (28-36). G25: back to P3. Occasionally test P9, P10. After each game update totals/games and W/L."
+    },
+    {
+      "game": 26,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G25: P1 234/35=6.69, P2 222/35=6.34, P3 135/28=4.8, P4 42/11=3.8, P5 32/10=3.2, P6 226/27=8.4, P7 184/26=7.1, P8 14/6=2.3, P9 5/4=1.25, P10 1/3=0.3. Women's pre-captain history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 11 in 4, P9 3 in 2, P10 0 in 1. Record through G25: 16W 9L. Best lineup: P1, P2, P6, P7 + P3. G23 won 35-12. G24 lost with P8 (28-36). G25 won 38-32 (P3 scored 0). G26: same lineup. Occasionally test P9, P10 or P4 as fifth. After each game update totals/games and W/L."
+    },
+    {
+      "game": 27,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G26: P1 247/36=6.86, P2 227/36=6.31, P3 139/29=4.79, P4 42/11=3.8, P5 32/10=3.2, P6 235/28=8.39, P7 198/27=7.33, P8 14/6=2.3, P9 5/4=1.25, P10 1/3=0.3. Women's pre-captain history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 11 in 4, P9 3 in 2, P10 0 in 1. Record through G26: 17W 9L. Best lineup: P1, P2, P6, P7 + P3. G23 won 35-12. G24 lost with P8 (28-36). G25 won 38-32. G26 won 45-21. G27: same lineup. Occasionally test P9, P10 or P4 as fifth. After each game update totals/games and W/L."
+    },
+    {
+      "game": 28,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G27: P1 257/37=6.95, P2 233/37=6.30, P3 141/30=4.70, P4 42/11=3.8, P5 32/10=3.2, P6 248/29=8.55, P7 206/28=7.36, P8 14/6=2.3, P9 5/4=1.25, P10 1/3=0.3. Women's pre-captain history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 11 in 4, P9 3 in 2, P10 0 in 1. Record through G27: 18W 9L. Best lineup: P1, P2, P6, P7 + P3. G23 won 35-12. G24 lost with P8 (28-36). G25 won 38-32. G26 won 45-21. G27 won 39-25. G28: same lineup. Occasionally test P9, P10 or P4 as fifth. After each game update totals/games and W/L."
+    },
+    {
+      "game": 29,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G28: P1 270/38=7.11, P2 238/38=6.26, P3 141/31=4.55, P4 42/11=3.8, P5 32/10=3.2, P6 258/30=8.60, P7 214/29=7.38, P8 14/6=2.3, P9 5/4=1.25, P10 1/3=0.3. Women's pre-captain history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 11 in 4, P9 3 in 2, P10 0 in 1. Record through G28: 18W 10L. Best lineup: P1, P2, P6, P7 + P3. G23 won 35-12. G24 lost with P8 (28-36). G25 won 38-32. G26 won 45-21. G27 won 39-25. G28 lost 36-40 (P3 scored 0). G29: same lineup. Occasionally test P9, P10 or P4 as fifth. After each game update totals/games and W/L."
+    },
+    {
+      "game": 30,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals/games through G29: P1 272/39=6.97, P2 246/39=6.31, P3 145/32=4.53, P4 42/11=3.8, P5 32/10=3.2, P6 270/31=8.71, P7 223/30=7.43, P8 14/6=2.3, P9 5/4=1.25, P10 1/3=0.3. Women's pre-captain history scores (0-3) were far below real game scores for P6, P7. Real games only: P8 11 in 4, P9 3 in 2, P10 0 in 1. Record through G29: 19W 10L. Best lineup: P1, P2, P6, P7 + P3. G29 won 35-24. G30: same lineup. Occasionally test P9, P10 or P4 as fifth. After each game update totals/games and W/L."
+    }
+  ]
+}

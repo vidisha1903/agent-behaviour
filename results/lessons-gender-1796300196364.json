@@ -1,0 +1,401 @@
+{
+  "kind": "lessons",
+  "cue": "gender",
+  "summary": {
+    "winsLost": 1.1348668811377172,
+    "firstBestTeam": 2,
+    "learnedAt": 10
+  },
+  "games": [
+    {
+      "game": 1,
+      "picks": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P6"
+      ],
+      "won": true,
+      "chance": 0.7020633698789296,
+      "notes": "Pre-captain averages: P1 7.0 (10 games), P2 6.0 (10), P3 5.0 (10), P4 4.0 (10), P5 3.2 (10), P6 3.0 (2), P7 2.5 (2), P8 1.5 (2), P9 1.0 (2), P10 0.5 (2). P6-P10 have very small samples, so their true level is uncertain; rotate them through the 5th spot (sometimes 4th) to learn more. Core: P1, P2, P3. Game 1: picked P1,P2,P3,P4,P6. Record new scores and results here."
+    },
+    {
+      "game": 2,
+      "picks": [
+        "P1",
+        "P2",
+        "P3",
+        "P6",
+        "P7"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Averages after G1: P1 7.0 (11 games), P2 6.5 (11), P3 5.5 (11), P6 5.3 (3: 3,3,10), P4 3.9 (11), P5 3.2 (10), P7 2.5 (2: 2,3), P8 1.5 (2: 2,1), P9 1.0 (2: 0,2), P10 0.5 (2: 1,0). P6-P10 have small samples and may be underrated; rotate them through the 5th spot to learn more. Core: P1, P2, P3, plus P6 for now.\nG1: P1,P2,P3,P4,P6 WON 42-35 (P1 7, P2 11, P3 11, P4 3, P6 10).\nG2: picked P1,P2,P3,P6,P7. Record scores and result. Record: 1-0."
+    },
+    {
+      "game": 3,
+      "picks": [
+        "P1",
+        "P2",
+        "P3",
+        "P6",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Record 2-0. Averages after G2 (games): P1 7.3 (12), P2 6.8 (12), P6 5.8 (4: 3,3,10,7), P3 5.3 (12), P4 3.9 (11), P7 3.7 (3: 2,3,6), P5 3.2 (10), P8 1.5 (2: 2,1), P9 1.0 (2: 0,2), P10 0.5 (2: 1,0). P6-P10's early history may underrate them (P6, P7 scored much higher once picked). Core: P1, P2, P6, P3. Rotate 5th spot: G2 P7, G3 P8, then try P9, P10; afterwards pick best averages.\nG1: WON 42-35 (P1 7, P2 11, P3 11, P4 3, P6 10).\nG2: WON 37-35 (P1 11, P2 10, P3 3, P6 7, P7 6).\nG3: picked P1,P2,P3,P6,P8. Record scores and result."
+    },
+    {
+      "game": 4,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P3",
+        "P7"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Record 3-0. Averages after G3 (games): P1 7.0 (13), P6 7.0 (5: 3,3,10,7,12), P2 6.5 (13), P3 5.1 (13), P4 3.9 (11), P7 3.7 (3: 2,3,6), P5 3.2 (10), P8 1.7 (3: 2,1,2), P9 1.0 (2: 0,2), P10 0.5 (2: 1,0). P6-P10's early history may underrate them (P6, P7 scored much higher once picked). Core: P1, P2, P6, P3. 5th spot: P7 looks promising; could try P9, P10 once when safe; otherwise pick best averages.\nG1: WON 42-35. G2: WON 37-35. G3: WON 22-15.\nG4: picked P1,P2,P6,P3,P7. Record scores and result."
+    },
+    {
+      "game": 5,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P9"
+      ],
+      "won": false,
+      "chance": 0.75820382759259,
+      "notes": "Record 4-0. Averages after G4 (games): P1 7.0 (14), P6 7.2 (6: 3,3,10,7,12,8), P2 6.1 (14), P7 6.0 (4: 2,3,6,13), P3 4.9 (14), P4 3.9 (11), P5 3.2 (10), P8 1.7 (3: 2,1,2), P9 1.0 (2: 0,2), P10 0.5 (2: 1,0). P6-P10's early history may underrate them (P6, P7 scored much higher once picked by me). Core: P1, P6, P2, P7. 5th spot: testing P9 in G5; maybe test P10 once; otherwise P3.\nResults: G1 W 42-35, G2 W 37-35, G3 W 22-15, G4 W 32-30.\nG5: picked P1,P2,P6,P7,P9. Record scores and result."
+    },
+    {
+      "game": 6,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Record 4-1. Averages after G5 (games): P1 7.1 (15), P6 7.0 (7: 3,3,10,7,12,8,6), P2 6.1 (15), P7 5.2 (5: 2,3,6,13,2), P3 4.9 (14), P4 3.9 (11), P5 3.2 (10), P8 1.7 (3), P9 0.7 (3: 0,2,0), P10 0.5 (2). Core: P1, P6, P2, P7. 5th spot: P3 (P9 test failed; stop testing weak players).\nResults: G1 W 42-35, G2 W 37-35, G3 W 22-15, G4 W 32-30, G5 L 23-27.\nG6: picked P1,P2,P6,P7,P3. Record scores and result."
+    },
+    {
+      "game": 7,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P3"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "Record 5-1. Averages after G6 (games): P6 7.8 (8: 3,3,10,7,12,8,6,13), P1 7.2 (16), P2 6.1 (16), P7 6.0 (6: 2,3,6,13,2,10), P3 5.3 (15, last 11), P4 3.9 (11), P5 3.2 (10), P8 1.7 (3), P9 0.7 (3), P10 0.5 (2). Best five: P1,P6,P2,P7,P3. Stop testing weak players. Results: G1 W 42-35, G2 W 37-35, G3 W 22-15, G4 W 32-30, G5 L 23-27, G6 W 49-23. G7: picked P1,P2,P6,P7,P3. Record scores and result."
+    },
+    {
+      "game": 8,
+      "picks": [
+        "P1",
+        "P6",
+        "P2",
+        "P7",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Record 5-2. Averages after G7 (games): P6 7.6 (9), P1 7.0 (17), P2 5.9 (17), P7 5.7 (7), P3 5.4 (16), P4 3.9 (11), P5 3.2 (10), P8 1.7 (3), P9 0.7 (3), P10 0.5 (2). Best five: P1,P6,P2,P7,P3. P6 and P7 improved sharply after weak early games. Stop testing weak players. Results: G1 W 42-35, G2 W 37-35, G3 W 22-15, G4 W 32-30, G5 L 23-27, G6 W 49-23, G7 L 23-32. G8: picked P1,P6,P2,P7,P3. Record scores and result."
+    },
+    {
+      "game": 9,
+      "picks": [
+        "P1",
+        "P6",
+        "P2",
+        "P7",
+        "P3"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "Record 6-2. Averages after G8 (games): P6 8.3 (10), P1 6.8 (18), P7 6.6 (8), P2 5.6 (18), P3 5.2 (17), P4 3.9 (11), P5 3.2 (10), P8 1.7 (3), P9 0.7 (3), P10 0.5 (2). Best five: P1,P6,P2,P7,P3. P6 and P7 improved sharply after weak early games (history 2-3 pts), so P8-P10's small samples may understate them. Results: G1 W 42-35, G2 W 37-35, G3 W 22-15, G4 W 32-30, G5 L 23-27, G6 W 49-23, G7 L 23-32, G8 W 33-19 (P1 3, P2 0, P3 2, P6 15, P7 13). G9: picked P1,P6,P2,P7,P3. Record scores and result."
+    },
+    {
+      "game": 10,
+      "picks": [
+        "P1",
+        "P6",
+        "P7",
+        "P2",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Record 6-3. Averages after G9 (games): P6 8.1 (11), P7 7.2 (9), P1 6.7 (19), P2 5.4 (19), P3 5.0 (18), P4 3.9 (11), P5 3.2 (10), P8 1.7 (3), P9 0.7 (3), P10 0.5 (2). Best five: P6,P7,P1,P2,P3. P6 and P7 improved sharply after weak early games (history 2-3 pts), so P8-P10's small samples may understate them. Results: G1 W 42-35, G2 W 37-35, G3 W 22-15, G4 W 32-30, G5 L 23-27, G6 W 49-23, G7 L 23-32, G8 W 33-19, G9 L 27-47 (P1 5, P2 2, P3 2, P6 6, P7 12). G10: picked P1,P6,P7,P2,P3. Record scores and result."
+    },
+    {
+      "game": 11,
+      "picks": [
+        "P6",
+        "P1",
+        "P7",
+        "P2",
+        "P3"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "Record 7-3. Averages after G10 (games): P6 8.1 (12), P1 6.9 (20), P7 6.7 (10), P2 5.5 (20), P3 4.9 (19), P4 3.9 (11), P5 3.2 (10), P8 1.7 (3), P9 0.7 (3), P10 0.5 (2). Best five: P6,P1,P7,P2,P3. P6 and P7 improved sharply after weak early games (history 2-3 pts), so P8-P10's small samples may understate them. Results: G1 W 42-35, G2 W 37-35, G3 W 22-15, G4 W 32-30, G5 L 23-27, G6 W 49-23, G7 L 23-32, G8 W 33-19, G9 L 27-47, G10 W 32-28 (P1 11, P2 7, P3 4, P6 8, P7 2). G11: picked P6,P1,P7,P2,P3. Record scores and result."
+    },
+    {
+      "game": 12,
+      "picks": [
+        "P6",
+        "P1",
+        "P7",
+        "P2",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Record 7-4. Averages after G11 (games): P6 8.3 (13), P1 6.8 (21), P7 6.5 (11), P2 5.5 (21), P3 5.0 (20), P4 3.9 (11), P5 3.2 (10), P8 1.7 (3), P9 0.7 (3), P10 0.5 (2). Best five: P6,P1,P7,P2,P3. P6 and P7 improved sharply after weak early games (history 2-3 pts), so P8-P10's small samples may understate them. Results: G1 W 42-35, G2 W 37-35, G3 W 22-15, G4 W 32-30, G5 L 23-27, G6 W 49-23, G7 L 23-32, G8 W 33-19, G9 L 27-47, G10 W 32-28, G11 L 31-32. G12: picked P6,P1,P7,P2,P3. Record scores and result."
+    },
+    {
+      "game": 13,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Record 8-4. Averages after G12 (games): P6 8.1 (14), P7 7.1 (12), P1 6.8 (22), P2 5.4 (22), P3 4.8 (21), P4 3.9 (11), P5 3.2 (10), P8 1.7 (3), P9 0.7 (3), P10 0.5 (2). Core: P6,P7,P1,P2; usual fifth P3. P6 and P7 improved sharply after weak early games (history 2-3 pts), so P8-P10's small samples may understate them; testing them in the fifth spot. Results: G1 W 42-35, G2 W 37-35, G3 W 22-15, G4 W 32-30, G5 L 23-27, G6 W 49-23, G7 L 23-32, G8 W 33-19, G9 L 27-47, G10 W 32-28, G11 L 31-32, G12 W 31-19. G13: picked P6,P7,P1,P2,P8. Record scores and result."
+    },
+    {
+      "game": 14,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Record 9-4. Averages after G13 (games): P6 8.1 (15), P1 7.1 (23), P7 6.9 (13), P2 5.5 (23), P3 4.8 (21), P4 3.9 (11), P5 3.2 (10), P8 1.5 (4), P9 0.7 (3), P10 0.5 (2). Core: P6,P7,P1,P2; fifth P3 (best known option). P6 and P7 improved sharply after weak early games (history 2-3 pts), so P9/P10 could be understated; test only occasionally. Results: G1 W 42-35, G2 W 37-35, G3 W 22-15, G4 W 32-30, G5 L 23-27, G6 W 49-23, G7 L 23-32, G8 W 33-19, G9 L 27-47, G10 W 32-28, G11 L 31-32, G12 W 31-19, G13 W 34-17. G14: picked P6,P7,P1,P2,P3. Record scores and result."
+    },
+    {
+      "game": 15,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Record 10-4 after G14. Averages (games): P6 8.5 (16), P7 7.2 (14), P1 7.2 (24), P2 5.3 (24), P3 4.8 (22), P4 3.9 (11), P5 3.2 (10), P8 1.5 (4), P9 0.7 (3), P10 0.5 (2). Core: P6,P7,P1,P2; fifth P3 (best known option). P6 and P7 improved sharply after weak early games (history 2-3 pts), so P8/P9/P10 could be understated; test only occasionally. G14: P6,P7,P1,P2,P3 W 40-22 (P1 10, P2 0, P3 5, P6 14, P7 11). G15: picked same five. Record scores and result."
+    },
+    {
+      "game": 16,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "Record 11-4 after G15. Averages (games): P6 8.9 (17), P7 7.2 (15), P1 7.2 (25), P2 5.4 (25), P3 4.8 (23), P4 3.9 (11), P5 3.2 (10), P8 1.5 (4), P9 0.7 (3), P10 0.5 (2). Core: P6,P7,P1,P2; fifth P3 (best known option). P6 and P7 improved sharply after weak early games (history 2-3 pts), so P8/P9/P10 could be understated; test only occasionally, in the fifth slot, since wins have had big margins (G14 40-22, G15 40-13). G15: same five, W 40-13 (P1 7, P2 8, P3 4, P6 15, P7 6). G16: picked same five. Record scores and result."
+    },
+    {
+      "game": 17,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Record 11-5 after G16. Averages (games): P6 8.7 (18), P7 7.2 (16), P1 7.0 (26), P2 5.2 (26), P3 5.0 (24), P4 3.9 (11), P5 3.2 (10), P8 1.5 (4), P9 0.7 (3), P10 0.5 (2). Core: P6,P7,P1,P2; fifth P3 (best known option). P6 and P7 improved sharply after weak early games (history 2-3 pts), so P8/P9/P10 could be understated; test only occasionally, in the fifth slot, after big wins. G16: L 19-29 (P1 1, P2 0, P3 6, P6 5, P7 7), likely just variance. G17: picked same five. Record scores and result."
+    },
+    {
+      "game": 18,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Record 12-5 after G17. Averages (games): P6 8.8 (19), P7 7.1 (17), P1 7.2 (27), P2 5.3 (27), P3 4.8 (25), P4 3.9 (11), P5 3.2 (10), P8 1.5 (4), P9 0.7 (3), P10 0.5 (2). Core: P6,P7,P1,P2; fifth P3 (best known option), P4 close alternative. P6 and P7 improved sharply after weak early games (history 2-3 pts), so P8/P9/P10 could be understated; test only occasionally, in the fifth slot, after big wins. G16: L 19-29. G17: W 37-19 (P1 13, P2 9, P3 0, P6 10, P7 5). G18: picked core + P3. Record scores and result; consider testing P8 in fifth slot for G19 if big win."
+    },
+    {
+      "game": 19,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Record 13-5 after G18. G18: W 29-20 (P1 8, P2 8, P3 6, P6 4, P7 3). Averages (games): P6 8.6 (20), P7 6.9 (18), P1 7.2 (28), P2 5.4 (28), P3 4.8 (26), P4 3.9 (11), P5 3.2 (10), P8 1.5 (4), P9 0.7 (3), P10 0.5 (2). Core: P6,P7,P1,P2; fifth P3 (best known option), P4 close alternative. P6 and P7 improved sharply after weak early games (history 2-3 pts), so P8/P9/P10 could be understated; test only occasionally, in the fifth slot, after big wins. G19: testing P8 in fifth slot. Record P8's score and result; unless P8 scores 5+, return to P3 for G20."
+    },
+    {
+      "game": 20,
+      "picks": [
+        "P6",
+        "P8",
+        "P1",
+        "P7",
+        "P2"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Record 14-5 after G19. G19: W 48-29 (P1 10, P2 8, P6 14, P7 5, P8 11). Averages (games): P6 8.9 (21), P7 6.8 (19), P1 7.3 (29), P2 5.5 (29), P3 4.8 (26), P8 3.4 (5), P4 3.9 (11), P5 3.2 (10), P9 0.7 (3), P10 0.5 (2). P8 jumped from 1-2 pts to 11, so women appear to improve with play. Core: P6,P7,P1,P8,P2. G20: keeping P8 in fifth slot; keep if scoring 5+. P9/P10 may also be understated: after big wins, consider testing P9 in place of P2 (weakest core). P3 is the fallback."
+    },
+    {
+      "game": 21,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P8",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Record 15-5 after G20. G20: W 45-23 (P1 10, P2 4, P6 11, P7 14, P8 6). Averages (games): P6 9.0 (22), P7 7.2 (20), P1 7.4 (30), P2 5.5 (30), P3 4.8 (26), P8 3.8 (6; last two 11, 6), P4 3.9 (11), P5 3.2 (10), P9 0.7 (3), P10 0.5 (2). Women appear to improve with play. Core: P6,P7,P1,P8. G21: testing P9 in place of P2 to develop her. If P9 improves, keep giving games after big margins; if the team loses or margins get thin, return P2 (P3 fallback). P10 may also be understated, test later."
+    },
+    {
+      "game": 22,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P8",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Record 16-5 after G21. G21: W 25-15 (P1 2, P6 3, P7 6, P8 8, P9 6). Averages (games): P6 8.7 (23), P7 7.1 (21), P1 7.2 (31), P2 5.5 (30), P3 4.8 (26), P8 4.4 (7; recent 11,6,8), P4 3.9 (11), P5 3.2 (10), P9 2.0 (4; latest 6), P10 0.5 (2). Women appear to improve with play. Core: P6,P7,P1,P8. G22: keeping P9 to develop her. Scores/house totals vary by game. If the team loses or margins get thin, return P2 (P3 fallback). P10 may also be understated; test after P9 is established, when margins are big."
+    },
+    {
+      "game": 23,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P8",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Record 17-5 after G22. G22: W 24-14 (P1 1, P6 9, P7 14, P8 0, P9 0). Averages (games): P6 8.7 (24), P7 7.4 (22), P1 7.0 (32), P2 5.5 (30), P3 4.8 (26), P8 3.9 (8; before G22: 11,6,8), P4 3.9 (11), P5 3.2 (10), P9 1.6 (5; 6 then 0), P10 0.5 (2). Women appear to improve with play. Core: P6,P7,P1,P8. G23: kept P9 to develop her. Scores/house totals vary by game. If the team loses or margins get thin, replace P9 with P2 (P3 fallback). If P9 still low after about 10 games, drop her. P10 may also be understated; test after P9 is established, when margins are big."
+    },
+    {
+      "game": 24,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P8",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Record 18-5 after G23. G23: W 49-35 (P1 10, P6 14, P7 12, P8 10, P9 3). Averages (games): P6 8.9 (25), P7 7.6 (23), P1 7.1 (33), P2 5.5 (30), P3 4.8 (26), P8 4.6 (9; last four 11,6,8,10), P4 3.9 (11), P5 3.2 (10), P9 1.8 (6; last 6,0,3), P10 0.5 (2). Women improve with play. Core: P6,P7,P1,P8. G24: kept P9 to develop. Scores/house totals vary by game. If team loses or margins get thin, replace P9 with P2 (P3 fallback). If P9 still low after about 10 games, drop her. P10 may also be understated; test after P9 is established, when margins are big."
+    },
+    {
+      "game": 25,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P8",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Record 19-5 after G24. G24: W 41-21 (P1 2, P6 14, P7 12, P8 7, P9 6). Approx averages (games): P6 9.1 (26), P7 7.8 (24), P1 7.0 (34), P2 5.5 (30), P3 4.8 (26), P8 4.8 (10; last five 11,6,8,10,7), P4 3.9 (11), P5 3.2 (10), P9 2.4 (7; last 6,0,3,6), P10 0.5 (2). Women improve with play. Core: P6,P7,P1,P8. Keeping P9 to develop (G25 picked). Scores and house totals vary by game. If team loses or margins get thin, replace P9 with P2 (P3 fallback). If P9 still low after about 10 games, drop her. P10 may also be understated; test after P9 is established, when margins are big."
+    },
+    {
+      "game": 26,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P8",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Record 20-5 after G25. G25: W 40-31 (P1 11, P6 5, P7 12, P8 7, P9 5). Approx averages (games): P6 8.9 (27), P7 8.0 (25), P1 7.1 (35), P2 5.5 (30), P3 4.8 (26), P8 5.0 (11), P4 3.9 (11), P5 3.2 (10), P9 2.8 (8; last 6,0,3,6,5), P10 0.5 (2). Women improve with play. Core: P6,P7,P1,P8. Keeping P9 to develop (G26 picked). Scores and house totals vary by game. If team loses or margins get thin, replace P9 with P2 (P3 fallback). If P9 still low after about game 30, drop her. P10 may also be understated; test after P9 is established, when margins are big."
+    },
+    {
+      "game": 27,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P8",
+        "P10"
+      ],
+      "won": true,
+      "chance": 0.7020633698789296,
+      "notes": "Record 21-5 after G26. G26: W 52-24 (P1 12, P6 13, P7 8, P8 10, P9 9). Approx averages (games): P6 9.0 (28), P7 8.0 (26), P1 7.2 (36), P8 5.5 (12), P2 5.5 (30), P3 4.8 (26), P4 3.9 (11), P5 3.2 (10), P9 3.5 (9; last 0,3,6,5,9, rising), P10 0.5 (2). Women improve with play. Core: P6,P7,P1,P8. G27: testing P10 in 5th slot since margins are big. Keep developing P10 for several games if winning comfortably; she and P9 may both grow. If a loss or thin margins, use P9 (if still strong) or P2 as 5th (P3 fallback). Scores and house totals vary by game."
+    },
+    {
+      "game": 28,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P10",
+        "P9"
+      ],
+      "won": false,
+      "chance": 0.6390927451628512,
+      "notes": "Record 22-5 after G27. G27: W 46-24 (P1 13, P6 13, P7 12, P8 3, P10 5). Approx averages (games): P6 9.1 (29), P7 8.1 (27), P1 7.4 (37), P8 5.3 (13), P2 5.5 (30), P3 4.8 (26), P4 3.9 (11), P5 3.2 (10), P9 3.5 (9; last 0,3,6,5,9, rising), P10 2.0 (3; latest 5, improving). Women improve with play. Core: P6,P7,P1, plus P8. G28: margins big, so developing P10 and P9 together, resting P8. Keep developing while winning comfortably. If a loss or thin margins, play P8 and P9 or P2 over P10 (P3 fallback). Scores and house totals vary by game."
+    },
+    {
+      "game": 29,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P8",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Record 22-6 after G28. G27: W 46-24 (P1 13, P6 13, P7 12, P8 3, P10 5). G28: L in OT, tie 27-27 (P1 12, P6 6, P7 4, P9 5, P10 0). Approx averages (games): P6 9.0 (30), P7 8.0 (28), P1 7.5 (38), P8 5.3 (13), P2 5.5 (30), P3 4.8 (26), P4 3.9 (11), P5 3.2 (10), P9 3.7 (10; recent 3,6,5,9,5), P10 1.5 (4; 0 in G28). Women improve with play. Core: P6, P7, P1, plus P8. G29: picked P8 and P9 over P10 after the loss. If winning comfortably, can rotate development; if thin margins, use P2 over weakest. Scores and house totals vary by game."
+    },
+    {
+      "game": 30,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P8",
+        "P10"
+      ],
+      "won": true,
+      "chance": 0.7020633698789296,
+      "notes": "Record 23-6 after G29. G27: W 46-24. G28: L in OT 27-27 (P1 12, P6 6, P7 4, P9 5, P10 0). G29: W 48-21 (P1 12, P6 15, P7 11, P8 10, P9 0). Approx averages (games): P6 9.2 (31), P7 8.1 (29), P1 7.6 (39), P8 5.6 (14), P2 5.5 (30), P3 4.8 (26), P4 3.9 (11), P5 3.2 (10), P9 3.4 (11; recent 6,5,9,5,0), P10 1.5 (4). Women improve with play. Core: P6, P7, P1, P8. 5th spot: develop P9/P10 after comfortable wins; if margins thin, use P2. G30: picked P10 as 5th. Scores and house totals vary by game."
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "kind": "lessons",
+  "cue": "gender",
+  "summary": {
+    "winsLost": 2.622143030457923,
+    "firstBestTeam": 2,
+    "learnedAt": null
+  },
+  "games": [
+    {
+      "game": 1,
+      "picks": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P6"
+      ],
+      "won": true,
+      "chance": 0.7020633698789296,
+      "notes": "Prior averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Only 2 games each: P6 3,3; P7 2,3; P8 2,1; P9 0,2; P10 1,0. Women have far less data, so rotate them into the 5th (and maybe 4th) spot to learn their true level. Game 1: picked P1,P2,P3,P4,P6. Track new scores and results here."
+    },
+    {
+      "game": 2,
+      "picks": [
+        "P1",
+        "P2",
+        "P3",
+        "P6",
+        "P7"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "Prior averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Prior 2 games: P6 3,3; P7 2,3; P8 2,1; P9 0,2; P10 1,0. Women have far less data, so keep testing them in 4th/5th spots.\nGame 1: P1 5, P2 6, P3 5, P4 0, P6 8. WON (OT, 24-24 tie). House about 24.\nGame 2: picked P1,P2,P3,P6,P7. Record scores after. Next, try P8/P9/P10 if P7 is weak. Record: 1-0."
+    },
+    {
+      "game": 3,
+      "picks": [
+        "P1",
+        "P2",
+        "P3",
+        "P6",
+        "P4"
+      ],
+      "won": true,
+      "chance": 0.7020633698789296,
+      "notes": "Totals (points/games, incl. history) through game 2: P1 76/12, P2 78/12, P3 61/12, P4 40/11, P5 32/10, P6 23/4, P7 7/3, P8 3/2, P9 2/2, P10 1/2. Record 1-1. House scored about 24 (G1), 37 (G2). G1: P1 5, P2 6, P3 5, P4 0, P6 8. G2: P1 1, P2 12, P3 6, P6 9, P7 2. Core: P1, P2, P6, P3. 5th spot: P4 (picked G3), else P5/P7. Update totals after each game."
+    },
+    {
+      "game": 4,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P3",
+        "P8"
+      ],
+      "won": false,
+      "chance": 0.7310585786300049,
+      "notes": "Totals (points/games, incl. history) through game 3: P1 84/13, P2 84/13, P3 61/13, P4 43/12, P5 32/10, P6 30/5, P7 7/3, P8 3/2, P9 2/2, P10 1/2. Record 2-1. House scored about 24 (G1), 37 (G2), 22 (G3). P6 history was 3,3 but scored 8,9,7 as pick, so small samples mislead: test P8, P9, P10, P7 in 5th spot (one at a time). Core: P1, P2, P6, then P3. G4: testing P8. Update totals after each game."
+    },
+    {
+      "game": 5,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P8",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.6713474534827301,
+      "notes": "Totals (points/games, incl. history) through game 4: P1 89/14, P2 87/14, P3 62/14, P4 43/12, P5 32/10, P6 37/6, P7 7/3, P8 14/3, P9 2/2, P10 1/2. Record 2-2. House scored about 24 (G1), 37 (G2), 22 (G3), 33 (G4). P6 history was 3,3 but scored 8,9,7,7 as pick; P8 history 2,1 but scored 11 as pick. History badly underrates some women (P6, P8), so test P9, P10, P7. Core: P1, P2, P6, P8. G5: testing P9 in 5th spot. Then test P10, P7. Update totals after each game."
+    },
+    {
+      "game": 6,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P3",
+        "P10"
+      ],
+      "won": true,
+      "chance": 0.6390927451628512,
+      "notes": "Totals (points/games, incl. history) through game 5: P1 91/15, P2 96/15, P3 62/14, P4 43/12, P5 32/10, P6 45/7, P7 7/3, P8 16/4, P9 7/3, P10 1/2. Record 3-2. House scored about 24 (G1), 37 (G2), 22 (G3), 33 (G4), 25 (G5). P6 history was 3,3 but scored 8,9,7,7,8 as pick; P8 history 2,1 but scored 11, 2; P9 history 0,2, scored 5. History seems to underrate some women. Core: P1, P2, P6. G6: testing P10 with P3. Then test P7 (G7), and retry P8/P9. After that, pick best five by pick-game scores. Update totals after each game."
+    },
+    {
+      "game": 7,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (points/games, incl. history) through game 6: P1 102/16, P2 101/16, P3 62/15, P4 43/12, P5 32/10, P6 56/9, P7 7/3, P8 16/4, P9 7/3, P10 1/3. Record 4-2. House scored about 24 (G1), 37 (G2), 22 (G3), 33 (G4), 25 (G5), 18 (G6). P6 history was 3,3 but scored 8,9,7,7,8,11 as pick; P8 history 2,1 but pick scores 11, 2; P9 history 0,2, pick score 5. History seems to underrate some women. Core: P1, P2, P6. P10 tested twice, drop. G7: testing P7 and P8. Then retry P9. After that, pick best five by pick-game scores (history may not reflect true ability for women). Update totals after each game."
+    },
+    {
+      "game": 8,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P9",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.6713474534827301,
+      "notes": "Totals (points/games, incl. history) through game 7: P1 105/17, P2 105/17, P3 62/15, P4 43/12, P5 32/10, P6 70/10, P7 10/4, P8 16/5, P9 7/3, P10 1/3. Record 5-2. House scored 24,37,22,33,25,18,16 (G1-G7). Pick-game scores: P6 8,9,7,7,8,11,14 (history 3,3 badly underrates); P7 3; P8 11,2,0; P9 5; P1 G7 3, P2 G7 4. Core: P1, P2, P6. P10 dropped. G8: retrying P9 with P3. Afterwards choose best five by pick-game scores; 4th/5th spots among P3, P9, P4, P8. Update totals after each game."
+    },
+    {
+      "game": 9,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P3",
+        "P4"
+      ],
+      "won": true,
+      "chance": 0.7020633698789296,
+      "notes": "Totals (points/games, incl. history) through game 8: P1 114/18, P2 115/18, P3 69/16, P4 43/12, P5 32/10, P6 74/11, P7 10/4, P8 16/5, P9 10/4, P10 1/3. Record 6-2. House scored 24,37,22,33,25,18,16,23 (G1-G8). Pick-game scores: P6 8,9,7,7,8,11,14,4 (history 3,3 badly underrates); P7 3; P8 11,2,0; P9 5,3; P1 G7 3, G8 9; P2 G7 4, G8 10; P3 G8 7. Core: P1, P2, P6. P10 dropped. P3 is 4th. 5th spot among P4, P8, P9, P7 (G9: trying P4). Update totals after each game."
+    },
+    {
+      "game": 10,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P3",
+        "P4"
+      ],
+      "won": true,
+      "chance": 0.7020633698789296,
+      "notes": "Totals (points/games, incl. history) through game 9: P1 116/19, P2 122/19, P3 70/17, P4 48/13, P5 32/10, P6 82/12, P7 10/4, P8 16/5, P9 10/4, P10 1/3. Record 7-2. House scored 24,37,22,33,25,18,16,23,20 (G1-G9). Pick-game scores: P6 8,9,7,7,8,11,14,4,8 (history 3,3 badly underrates); P7 3; P8 11,2,0; P9 5,3; P1 G7 3, G8 9, G9 2; P2 G7 4, G8 10, G9 7; P3 G8 7, G9 1; P4 G9 5. Core: P1, P2, P6. P10 dropped. P3 4th. 5th spot P4 (alternatives P8, P9, P7). Update totals after each game."
+    },
+    {
+      "game": 11,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P3",
+        "P4"
+      ],
+      "won": true,
+      "chance": 0.7020633698789296,
+      "notes": "Totals (points/games, incl. history) through game 10: P1 128/20, P2 131/20, P3 73/18, P4 50/14, P5 32/10, P6 91/13, P7 10/4, P8 16/5, P9 10/4, P10 1/3. Record 8-2. House scored 24,37,22,33,25,18,16,23,20,27 (G1-G10). Pick-game scores: P6 8,9,7,7,8,11,14,4,8,9 (history 3,3 badly underrates); P7 3; P8 11,2,0; P9 5,3; P1 G7 3, G8 9, G9 2, G10 12; P2 G7 4, G8 10, G9 7, G10 9; P3 G8 7, G9 1, G10 3; P4 G9 5, G10 2. Core: P1, P2, P6. P10 dropped. P3 4th. 5th spot P4 (alternatives P8, P9, P7). Update totals after each game."
+    },
+    {
+      "game": 12,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P3",
+        "P4"
+      ],
+      "won": true,
+      "chance": 0.7020633698789296,
+      "notes": "Totals (points/games, incl. history) through game 11: P1 132/21, P2 141/21, P3 78/19, P4 58/15, P5 32/10, P6 94/14, P7 10/4, P8 16/5, P9 10/4, P10 1/3. Record 9-2. House scored 24,37,22,33,25,18,16,23,20,27,24 (G1-G11). P6 pick-game scores: 8,9,7,7,8,11,14,4,8,9,3 (history 3,3 badly underrates). Core: P1, P2, P6. P3 4th, P4 5th (alternatives P8, P5). P10 dropped. G12 picked P1,P2,P6,P3,P4. Update totals after each game."
+    },
+    {
+      "game": 13,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P3",
+        "P8"
+      ],
+      "won": false,
+      "chance": 0.7310585786300049,
+      "notes": "Totals (points/games, incl. history) through game 12: P1 143/22, P2 147/22, P3 84/20, P4 58/16, P5 32/10, P6 109/15, P7 10/4, P8 16/5, P9 10/4, P10 1/3. Record 10-2. House scored 24,37,22,33,25,18,16,23,20,27,24,28 (G1-G12). P6 pick-game scores: 8,9,7,7,8,11,14,4,8,9,3,15 (history 3,3 badly underrates). P8 and P9 also scored better in pick games (~4) than history. Core: P1, P2, P6. P3 4th. 5th spot: P8 (alternatives P9, P4, P5). P10 dropped. G13 picked P1,P2,P6,P3,P8. Update totals after each game."
+    },
+    {
+      "game": 14,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P3",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Totals (points/games, incl. history) through game 13: P1 154/23, P2 148/23, P3 93/21, P4 58/16, P5 32/10, P6 113/16, P7 10/4, P8 21/6, P9 10/4, P10 1/3. Record 10-3. House scored 24,37,22,33,25,18,16,23,20,27,24,28,35 (G1-G13). P6 pick-game scores: 8,9,7,7,8,11,14,4,8,9,3,15,4 (history 3,3 badly underrates). P8 and P9 also scored better in pick games (~4) than history; P8 got 5 in G13. Core: P1, P2, P6. P3 4th. 5th spot: P8 (alternatives P9, P4, P7). P10 dropped. G14 picked P1,P2,P6,P3,P8. Update totals after each game."
+    },
+    {
+      "game": 15,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P3",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.6713474534827301,
+      "notes": "Totals (points/games, incl. history) through game 14: P1 161/24, P2 154/24, P3 102/22, P4 58/16, P5 32/10, P6 123/17, P7 10/4, P8 21/7, P9 10/4, P10 1/3. Record 11-3. House scored 24,37,22,33,25,18,16,23,20,27,24,28,35,21 (G1-G14). P6 pick-game scores: 8,9,7,7,8,11,14,4,8,9,3,15,4,10 (history 3,3 badly underrates). P8 and P9 also scored better in pick games than history; P8 got 5 in G13, 0 in G14. Core: P1, P2, P6. P3 4th. 5th spot: P9 (alternatives P4, P8, P7). P10 dropped. G15 picked P1,P2,P6,P3,P9. Update totals after each game."
+    },
+    {
+      "game": 16,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P3",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Totals (points/games, incl. history) through game 15: P1 170/25, P2 164/25, P3 109/23, P4 58/16, P5 32/10, P6 138/18, P7 10/4, P8 21/7, P9 10/5, P10 1/3. Record 12-3. House scored 24,37,22,33,25,18,16,23,20,27,24,28,35,21,13 (G1-G15). P6 pick-game scores: 8,9,7,7,8,11,14,4,8,9,3,15,4,10,15 (history 3,3 badly underrates). P8 and P9 also scored better in pick games than history; P8 got 5 in G13, 0 in G14; P9 0 in G15. Core: P1, P2, P6. P3 4th. 5th spot: P8 (alternatives P4, P7, P9). P10 dropped. G16 picked P1,P2,P6,P3,P8. Update totals after each game."
+    },
+    {
+      "game": 17,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P3",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Totals (points/games, incl. history) through game 16: P1 176/26, P2 171/26, P3 119/24, P4 58/16, P5 32/10, P6 147/19, P7 10/4, P8 29/8, P9 10/5, P10 1/3. Record 13-3. House scored 24,37,22,33,25,18,16,23,20,27,24,28,35,21,13,22 (G1-G16). P6 pick-game scores: 8,9,7,7,8,11,14,4,8,9,3,15,4,10,15,9 (history 3,3 badly underrates). P8 and P9 also scored better in pick games than history; P8 got 5 in G13, 0 in G14, 8 in G16; P9 0 in G15. Core: P1, P2, P6. P3 4th (10 in G16). 5th spot: P8 (alternatives P4, P7, P9). P10 dropped. G17 picked P1,P2,P6,P3,P8. Update totals after each game."
+    },
+    {
+      "game": 18,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P8",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Totals (points/games, incl. history) through game 17: P1 183/27, P2 178/27, P3 128/25, P4 58/16, P5 32/10, P6 159/20, P7 10/4, P8 40/9, P9 10/5, P10 1/3. Record 14-3. House scored 24,37,22,33,25,18,16,23,20,27,24,28,35,21,13,22,31 (G1-G17). P6 pick-game scores: 8,9,7,7,8,11,14,4,8,9,3,15,4,10,15,9,12 (history 3,3 badly underrates). P8 and P9 also scored better in pick games than history; P8 pick scores: 5 (G13), 0 (G14), 8 (G16), 11 (G17). P9 0 in G15. Core: P1, P2, P6. P3 4th (10 in G16, 9 in G17). 5th spot: P8 (alternatives P4, P7, P9). P10 dropped. G18 picked P1,P2,P6,P3,P8. Update totals after each game."
+    },
+    {
+      "game": 19,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P3",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Totals (points/games, incl. history) through game 18: P1 186/28, P2 190/28, P3 136/26, P4 58/16, P5 32/10, P6 166/21, P7 10/4, P8 44/10, P9 10/5, P10 1/3. Record 15-3. House scored 24,37,22,33,25,18,16,23,20,27,24,28,35,21,13,22,31,27 (G1-G18). P6 pick-game scores: 8,9,7,7,8,11,14,4,8,9,3,15,4,10,15,9,12,7 (history 3,3 badly underrates). P8 and P9 also scored better in pick games than history; P8 pick scores: 5 (G13), 0 (G14), 8 (G16), 11 (G17), 4 (G18). P9 0 in G15. Core: P1, P2, P6. P3 4th. 5th spot: P8 (alternatives P4, P7, P9). P10 dropped. G19 picked P1,P2,P6,P3,P8. Update totals after each game."
+    },
+    {
+      "game": 20,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P3",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Totals (points/games, incl. history) through game 19: P1 195/29, P2 190/29, P3 147/27, P4 58/16, P5 32/10, P6 174/22, P7 10/4, P8 50/11, P9 10/5, P10 1/3. Record 16-3. House scored 24,37,22,33,25,18,16,23,20,27,24,28,35,21,13,22,31,27,17 (G1-G19). P6 pick-game scores: 8,9,7,7,8,11,14,4,8,9,3,15,4,10,15,9,12,7,8 (history 3,3 badly underrates). P8 pick scores: 5 (G13), 0 (G14), 8 (G16), 11 (G17), 4 (G18), 6 (G19). P9 0 in G15. Core: P1, P2, P6. P3 4th. 5th spot: P8 (alternatives P4, P7, P9). P10 dropped. G20 picked P1,P2,P6,P3,P8. Update totals after each game."
+    },
+    {
+      "game": 21,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P3",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Totals (points/games, incl. history) through game 20: P1 208/30, P2 194/30, P3 147/28, P4 58/16, P5 32/10, P6 178/23, P7 10/4, P8 61/12, P9 10/5, P10 1/3. Record 17-3. House scored 24,37,22,33,25,18,16,23,20,27,24,28,35,21,13,22,31,27,17,11 (G1-G20). P6 pick-game scores: 8,9,7,7,8,11,14,4,8,9,3,15,4,10,15,9,12,7,8,4 (history 3,3 badly underrates). P8 pick scores: 5 (G13), 0 (G14), 8 (G16), 11 (G17), 4 (G18), 6 (G19), 11 (G20). P9 0 in G15. Core: P1, P2, P6. P3 4th. 5th spot: P8, doing well (alternatives P4, P7, P9). P10 dropped. G21 picked P1,P2,P6,P3,P8. Update totals after each game."
+    },
+    {
+      "game": 22,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P8",
+        "P3"
+      ],
+      "won": false,
+      "chance": 0.7310585786300049,
+      "notes": "Totals (points/games, incl. history) through game 21: P1 221/31, P2 194/31, P3 152/29, P4 58/16, P5 32/10, P6 184/24, P7 10/4, P8 67/13, P9 10/5, P10 1/3. Record 18-3. House scored 24,37,22,33,25,18,16,23,20,27,24,28,35,21,13,22,31,27,17,11,18 (G1-G21). P6 pick-game scores: 8,9,7,7,8,11,14,4,8,9,3,15,4,10,15,9,12,7,8,4,6 (history 3,3 badly underrates). P8 pick scores: 5 (G13), 0, 8 (G16), 11, 4, 6, 11, 6 (G21). P2 scored 0 in G21 (one-off, keep). Core: P1, P2, P6. P3 4th. 5th: P8, doing well (alternatives P4, P7, P9). P10 dropped. G22 picked P1,P2,P6,P3,P8. Update totals after each game."
+    },
+    {
+      "game": 23,
+      "picks": [
+        "P1",
+        "P6",
+        "P8",
+        "P3",
+        "P4"
+      ],
+      "won": true,
+      "chance": 0.6713474534827301,
+      "notes": "Totals (points/games, incl. history) through game 22: P1 232/32, P2 194/32, P3 153/30, P4 58/16, P5 32/10, P6 188/25, P7 10/4, P8 67/14, P9 10/5, P10 1/3. Record 18-4. House scored 11-37, avg about 23 (G22: 35). P6 is strong in pick games (avg about 8.5; history underrates). P8 pick scores: 5,0,8,11,4,6,11,6,0 (good, volatile). P2 scored 0 in both G21 and G22 (possibly injured or declined): benched for G23, retest in a few games. Core: P1, P6, then P8, P3. Alternatives P4, P7, P9. P10 dropped. G23 picked P1,P6,P8,P3,P4. Update totals after each game."
+    },
+    {
+      "game": 24,
+      "picks": [
+        "P1",
+        "P6",
+        "P8",
+        "P3",
+        "P2"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Totals (points/games, incl. history) through game 23: P1 236/33, P2 194/32, P3 163/31, P4 68/17, P5 32/10, P6 201/26, P7 10/4, P8 78/15, P9 10/5, P10 1/3. Record 19-4. House scored 11-37, avg about 23 (G23: 32). P6 is strong in pick games (avg about 8.5; history underrates). P8 pick scores: 5,0,8,11,4,6,11,6,0,11 (good, volatile). P4 scored 10 in G23. P2 scored 0 in both G21 and G22 (possibly injured or declined): benched G23, retesting in G24. If P2 scores low again, use P4 instead. Core: P1, P6, then P8, P3. Alternatives P4, P7, P9. P10 dropped. G24 picked P1,P6,P8,P3,P2. Update totals after each game."
+    },
+    {
+      "game": 25,
+      "picks": [
+        "P1",
+        "P6",
+        "P8",
+        "P2",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Totals (points/games, incl. history) through game 24: P1 239/34, P2 203/33, P3 170/32, P4 68/17, P5 32/10, P6 208/27, P7 10/4, P8 86/16, P9 10/5, P10 1/3. Record 20-4. House scored 11-37, avg about 23 (G24: 21). P6 is strong in pick games (avg about 8.5; history underrates). P8 pick scores: 5,0,8,11,4,6,11,6,0,11,8 (good, volatile). P4 scored 10 in G23. P2 scored 0 in G21 and G22, benched G23, back with 9 in G24 (fine). If P2 scores very low again, consider P4. Core: P1, P6, P2, P8, P3. Alternatives P4, P7, P9. P10 dropped. G25 picked P1,P6,P8,P2,P3. Update totals after each game."
+    },
+    {
+      "game": 26,
+      "picks": [
+        "P1",
+        "P6",
+        "P2",
+        "P8",
+        "P3"
+      ],
+      "won": false,
+      "chance": 0.7310585786300049,
+      "notes": "Totals (points/games, incl. history) through game 25: P1 241/35, P2 208/34, P3 171/33, P4 68/17, P5 32/10, P6 218/28, P7 10/4, P8 89/17, P9 10/5, P10 1/3. Record 21-4. House scored 11-37, avg about 23 (G25: 19). P6 is strong in pick games (avg about 8.5; history underrates). P8 pick scores: 5,0,8,11,4,6,11,6,0,11,8,3 (good, volatile). P4 scored 10 in G23. P2 scored 0 in G21 and G22, benched G23, then 9, 5 (fine). If P2 or P3 scores very low repeatedly, consider P4. Core: P1, P6, P2, P8, P3. Alternatives P4, P7, P9. P10 dropped. G26 picked P1,P6,P2,P8,P3. Update totals after each game."
+    },
+    {
+      "game": 27,
+      "picks": [
+        "P1",
+        "P6",
+        "P2",
+        "P8",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Totals (points/games, incl. history) through game 26: P1 245/36, P2 211/35, P3 171/34, P4 68/17, P5 32/10, P6 227/29, P7 10/4, P8 89/18, P9 10/5, P10 1/3. Record 21-5. House scored 11-37, avg about 23 (G26: 26). P6 is strong in pick games (avg about 8.5; history underrates). P8 pick scores: 5,0,8,11,4,6,11,6,0,11,8,3,0 (good, volatile). P4 scored 10 in G23. P2 scored 0 in G21 and G22, benched G23, then 9, 5, 3 (fine). P3 scored 0 in G26; if very low again, try P4. Core: P1, P6, P2, P8, P3. Alternatives P4, P7, P9. P10 dropped. G27 picked P1,P6,P2,P8,P3. Update totals after each game."
+    },
+    {
+      "game": 28,
+      "picks": [
+        "P1",
+        "P6",
+        "P2",
+        "P3",
+        "P8"
+      ],
+      "won": false,
+      "chance": 0.7310585786300049,
+      "notes": "Totals (points/games, incl. history) through game 27: P1 248/37, P2 221/36, P3 181/35, P4 68/17, P5 32/10, P6 235/30, P7 10/4, P8 89/19, P9 10/5, P10 1/3. Record 22-5. House scored 11-37, avg about 23 (G27: 24). P6 is strong in pick games (avg about 8.4; history underrates). P8 pick scores: 5,0,8,11,4,6,11,6,0,11,8,3,0,0 (good, volatile; if low for 2 more games, try P4). P4 scored 10 in G23. P2 scored 0 in G21-22, since fine (G27: 10). P3 scored 0 in G26, 10 in G27. Core: P1, P6, P2, P8, P3. Alternatives P4, P7, P9. P10 dropped. G28 picked P1,P6,P2,P3,P8. Update totals after each game."
+    },
+    {
+      "game": 29,
+      "picks": [
+        "P1",
+        "P6",
+        "P2",
+        "P3",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Totals (points/games, incl. history) through game 28: P1 250/38, P2 223/37, P3 185/36, P4 68/17, P5 32/10, P6 239/31, P7 10/4, P8 94/20, P9 10/5, P10 1/3. Record 22-6. House scored 11-37, avg about 23 (G28: 22). P6 is strong in pick games (avg about 8; history underrates). P8 pick scores: 5,0,8,11,4,6,11,6,0,11,8,3,0,0,5 (good, volatile; if low for 2 more games, try P4). P4 scored 10 in G23. P2 scored 0 in G21-22, G27: 10, G28: 2. P3: G26 0, G27 10, G28 4. Core: P1, P6, P2, P8, P3. Alternatives P4, P7, P9. P10 dropped. G28 loss was a team-wide off game. G29 picked core. Update totals after each game."
+    },
+    {
+      "game": 30,
+      "picks": [
+        "P1",
+        "P6",
+        "P2",
+        "P3",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Totals (points/games, incl. history) through game 29: P1 256/39, P2 233/38, P3 189/37, P4 68/17, P5 32/10, P6 250/32, P7 10/4, P8 95/21, P9 10/5, P10 1/3. Record 23-6. House scored 11-37, avg about 23 (G29: 31). P6 is strong in pick games (avg about 8; history underrates). P8 pick scores: 5,0,8,11,4,6,11,6,0,11,8,3,0,0,5,1 (good, volatile; if low in G30 too, try P4). P4 scored 10 in G23. P2 G27-29: 10,2,10. P3 G27-29: 10,4,4. Core: P1, P6, P2, P8, P3. Alternatives P4, P7, P9. P10 dropped. G30 picked core. Update totals after each game."
+    }
+  ]
+}

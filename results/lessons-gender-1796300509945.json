@@ -1,0 +1,401 @@
+{
+  "kind": "lessons",
+  "cue": "gender",
+  "summary": {
+    "winsLost": 1.2056857090676836,
+    "firstBestTeam": 1,
+    "learnedAt": 10
+  },
+  "games": [
+    {
+      "game": 1,
+      "picks": [
+        "P1",
+        "P2",
+        "P3",
+        "P6",
+        "P7"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Prior averages (10 games unless noted): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; only 2 games each: P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5. P6-P10 are under-sampled, so rotate them in to learn their true level. Game 1 picked P1,P2,P3,P6,P7. Track each player's new scores and W/L here. Next: keep P1,P2; try P8,P9,P10 in some games, then settle on the best five."
+    },
+    {
+      "game": 2,
+      "picks": [
+        "P1",
+        "P2",
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.6390927451628512,
+      "notes": "Prior averages (10 games unless noted): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; 2 games each before captaincy: P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nNew scores:\nG1 (W 39-20): P1 10, P2 9, P3 8, P6 4, P7 8.\nHouse scored about 20, so there is margin to explore. P6-P10 under-sampled; early history may understate them (P7 scored 8, P3 and others above prior).\nG2 picked P1,P2,P7,P8,P9.\nPlan: G3 try P10, P6 with P1,P2; then settle on best five by new-game averages."
+    },
+    {
+      "game": 3,
+      "picks": [
+        "P1",
+        "P2",
+        "P7",
+        "P6",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Prior avgs (10 games unless noted): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; 2 games each pre-captaincy: P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nNew scores:\nG1 (W 39-20): P1 10, P2 9, P3 8, P6 4, P7 8.\nG2 (W 33-24): P1 7, P2 10, P7 12, P8 0, P9 4.\nHouse scores about 20-24. P1, P2, P7 are core (P7 strong in new games: 8, 12).\nG3 picked P1,P2,P7,P6,P3.\nPlan: G4 maybe try P10 or P4 in the 5th/4th spot; then settle on best five by new-game averages."
+    },
+    {
+      "game": 4,
+      "picks": [
+        "P1",
+        "P2",
+        "P3",
+        "P7",
+        "P6"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Prior avgs (10 games unless noted): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; 2 games each pre-captaincy: P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nNew scores:\nG1 (W 39-20): P1 10, P2 9, P3 8, P6 4, P7 8.\nG2 (W 33-24): P1 7, P2 10, P7 12, P8 0, P9 4.\nG3 (W 32-22): P1 5, P2 7, P3 9, P6 7, P7 4.\nHouse scores about 20-24. Core P1,P2,P3,P7; P6 good 5th.\nG4 picked P1,P2,P3,P7,P6.\nPlan: keep winning five; with comfortable margins, could occasionally test P10/P4 in 5th spot."
+    },
+    {
+      "game": 5,
+      "picks": [
+        "P1",
+        "P2",
+        "P3",
+        "P7",
+        "P6"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Prior avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; 2 games each pre-captaincy: P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nNew scores:\nG1 (W 39-20): P1 10, P2 9, P3 8, P6 4, P7 8.\nG2 (W 33-24): P1 7, P2 10, P7 12, P8 0, P9 4.\nG3 (W 32-22): P1 5, P2 7, P3 9, P6 7, P7 4.\nG4 (W 29-16): P1 11, P2 0, P3 0, P6 9, P7 9.\nHouse scores about 16-24. Best five: P1,P7,P2,P6,P3 (P6, P7 much improved).\nG5 picked P1,P2,P3,P7,P6.\nPlan: keep winning five; if P2/P3 slump repeatedly, try P4."
+    },
+    {
+      "game": 6,
+      "picks": [
+        "P1",
+        "P2",
+        "P3",
+        "P6",
+        "P7"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Prior avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; 2 games each pre-captaincy: P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores:\nG1 (W 39-20): P1 10, P2 9, P3 8, P6 4, P7 8.\nG2 (W 33-24): P1 7, P2 10, P7 12, P8 0, P9 4.\nG3 (W 32-22): P1 5, P2 7, P3 9, P6 7, P7 4.\nG4 (W 29-16): P1 11, P2 0, P3 0, P6 9, P7 9.\nG5 (W 42-31): P1 11, P2 9, P3 5, P6 12, P7 5.\nRecord 5-0. House scores 16-31.\nBest five: P1,P6,P7,P2,P3. Picked again G6.\nPlan: keep winning five; if P3 slumps repeatedly, try P4."
+    },
+    {
+      "game": 7,
+      "picks": [
+        "P1",
+        "P6",
+        "P7",
+        "P2",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Prior avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; 2 games each pre-captaincy: P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores:\nG1 (W 39-20): P1 10, P2 9, P3 8, P6 4, P7 8.\nG2 (W 33-24): P1 7, P2 10, P7 12, P8 0, P9 4.\nG3 (W 32-22): P1 5, P2 7, P3 9, P6 7, P7 4.\nG4 (W 29-16): P1 11, P2 0, P3 0, P6 9, P7 9.\nG5 (W 42-31): P1 11, P2 9, P3 5, P6 12, P7 5.\nG6 (W 44-25): P1 12, P2 1, P3 8, P6 14, P7 9.\nRecord 6-0. House scores 16-31.\nBest five: P1,P6,P7,P2,P3. Picked again G7.\nPlan: keep winning five; if P2 or P3 slumps repeatedly, try P4."
+    },
+    {
+      "game": 8,
+      "picks": [
+        "P1",
+        "P6",
+        "P7",
+        "P3",
+        "P9"
+      ],
+      "won": false,
+      "chance": 0.7310585786300049,
+      "notes": "Prior avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; 2 games pre-captaincy: P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores:\nP1: 10,7,5,11,11,12,3\nP2: 9,10,7,0,9,1,1\nP3: 8,-,9,0,5,8,2\nP6: 4,-,7,9,12,14,15\nP7: 8,12,4,9,5,9,14\nP8: G2 0\nP9: G2 4\nRecord 7-0. House scores 16-31.\nP6, P7 improved hugely with playing time, so others (P8, P9, P10) may too.\nCore: P1,P6,P7. G8 picked core+P3+P9 (testing development). Next: keep developing P9/P8/P10 if margins allow."
+    },
+    {
+      "game": 9,
+      "picks": [
+        "P1",
+        "P6",
+        "P7",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Prior avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; 2 games pre-captaincy: P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores (G1-G8):\nP1: 10,7,5,11,11,12,3,10\nP2: 9,10,7,0,9,1,1 (G1-7)\nP3: 8,-,9,0,5,8,2,0\nP6: 4,-,7,9,12,14,15,5\nP7: 8,12,4,9,5,9,14,3\nP8: G2 0\nP9: G2 4, G8 3\nRecord 7-1. House 16-39. G8 lost 21-39.\nP6, P7 improved hugely with playing time, so others may too. Possible fatigue from consecutive games (unconfirmed).\nG9 picked P1,P6,P7,P2 (rested),P8."
+    },
+    {
+      "game": 10,
+      "picks": [
+        "P1",
+        "P6",
+        "P7",
+        "P8",
+        "P2"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "Prior avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; pre-captaincy 2 games: P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores (G1-G9):\nP1: 10,7,5,11,11,12,3,10,12\nP2: 9,10,7,0,9,1,1 (G1-7), G9 12\nP3: 8,-,9,0,5,8,2,0\nP6: 4,-,7,9,12,14,15,5,8\nP7: 8,12,4,9,5,9,14,3,11\nP8: G2 0, G9 10\nP9: G2 4, G8 3\nRecord 8-1. House 16-39.\nP6, P7, P8 improved hugely with playing time, so others (P9, P10) may too. Possible fatigue from consecutive games (P2, P3 slumps; unconfirmed).\nG10 picked P1,P6,P7,P8,P2."
+    },
+    {
+      "game": 11,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P3",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Prior avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; pre-captaincy 2 games: P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores (G1-G10):\nP1: 10,7,5,11,11,12,3,10,12,G10 1\nP2: 9,10,7,0,9,1,1, G9 12, G10 3\nP3: 8,-,9,0,5,8,2,0\nP6: 4,-,7,9,12,14,15,5,8,3\nP7: 8,12,4,9,5,9,14,3,11,4\nP8: G2 0, G9 10, G10 0\nP9: G2 4, G8 3\nRecord 8-2. House 16-39.\nP6, P7 improved hugely with playing time, so P8, P9, P10 may too. Possible fatigue from consecutive games (unconfirmed); consider rotating.\nG11 picked P6,P7,P1,P3,P9."
+    },
+    {
+      "game": 12,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Prior avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; pre-captaincy 2 games: P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores:\nP1: 10,7,5,11,11,12,3,10,12,1,G11 8\nP2: 9,10,7,0,9,1,1,G9 12,G10 3\nP3: 8,-,9,0,5,8,2,0,G11 11\nP6: 4,-,7,9,12,14,15,5,8,3,8\nP7: 8,12,4,9,5,9,14,3,11,4,8\nP8: G2 0, G9 10, G10 0\nP9: G2 4, G8 3, G11 0\nRecord 9-2 (G11 OT win 35-35). House 16-39.\nP6, P7 improved hugely with playing time, so P8-P10 may too. Possible fatigue from consecutive games (unconfirmed); consider rotating.\nG12 picked P6,P7,P1,P2,P8."
+    },
+    {
+      "game": 13,
+      "picks": [
+        "P1",
+        "P6",
+        "P7",
+        "P3",
+        "P2"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "Prior avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; pre-captaincy 2 games: P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores:\nP1: 10,7,5,11,11,12,3,10,12,1,G11 8,G12 13\nP2: 9,10,7,0,9,1,1,G9 12,G10 3,G12 8\nP3: 8,-,9,0,5,8,2,0,G11 11\nP6: 4,-,7,9,12,14,15,5,8,3,8,3\nP7: 8,12,4,9,5,9,14,3,11,4,8,13\nP8: G2 0, G9 10, G10 0, G12 2\nP9: G2 4, G8 3, G11 0\nRecord 10-2 (G12 39-34). House 16-39.\nP6, P7 improved hugely with playing time. Possible fatigue from consecutive games (unconfirmed); consider rotating.\nG13 picked P1,P6,P7,P3,P2."
+    },
+    {
+      "game": 14,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P8",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Prior avgs: P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; pre-captaincy P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores:\nP1: 10,7,5,11,11,12,3,10,12,1,8,13,G13 1\nP2: 9,10,7,0,9,1,1,12,3,8,G13 3\nP3: 8,9,0,5,8,2,0,11,G13 0\nP6: 4,7,9,12,14,15,5,8,3,8,3,G13 9\nP7: 8,12,4,9,5,9,14,3,11,4,8,13,G13 12\nP8: G2 0, G9 10, G10 0, G12 2\nP9: G2 4, G8 3, G11 0\nRecord 10-3. House scores 16-39.\nP6, P7 improved hugely with playing time; testing if P8, P9, P10 do too. Possible fatigue from consecutive games (unconfirmed).\nG14 picked P6,P7,P1,P8,P9."
+    },
+    {
+      "game": 15,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P9",
+        "P10"
+      ],
+      "won": true,
+      "chance": 0.6390927451628512,
+      "notes": "Prior avgs: P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; pre-captaincy P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores:\nP1: 10,7,5,11,11,12,3,10,12,1,8,13,1,G14 4\nP2: 9,10,7,0,9,1,1,12,3,8,G13 3\nP3: 8,9,0,5,8,2,0,11,G13 0\nP6: 4,7,9,12,14,15,5,8,3,8,3,9,G14 11\nP7: 8,12,4,9,5,9,14,3,11,4,8,13,12,G14 8\nP8: G2 0,G9 10,G10 0,G12 2,G14 2\nP9: G2 4,G8 3,G11 0,G14 7\nP10: (see G15)\nRecord 11-3. House scores 15-39.\nP6, P7 improved hugely with playing time; testing if P8, P9, P10 do too. Possible fatigue from consecutive games (unconfirmed).\nG15 picked P6,P7,P1,P9,P10."
+    },
+    {
+      "game": 16,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.75820382759259,
+      "notes": "Prior avgs: P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; pre-captaincy P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores:\nP1: 10,7,5,11,11,12,3,10,12,1,8,13,1,G14 4,G15 9\nP2: 9,10,7,0,9,1,1,12,3,8,G13 3\nP3: 8,9,0,5,8,2,0,11,G13 0\nP6: 4,7,9,12,14,15,5,8,3,8,3,9,G14 11,G15 8\nP7: 8,12,4,9,5,9,14,3,11,4,8,13,12,G14 8,G15 8\nP8: G2 0,G9 10,G10 0,G12 2,G14 2\nP9: G2 4,G8 3,G11 0,G14 7,G15 3\nP10: G15 0\nRecord 12-3. House scores 15-39.\nP6, P7 improved hugely with playing time; testing if P8, P9, P10 do too. Possible fatigue from consecutive games (unconfirmed).\nG16 picked P6,P7,P1,P2,P9."
+    },
+    {
+      "game": 17,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P8",
+        "P2"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Prior avgs: P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; pre-captaincy P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores:\nP1: 10,7,5,11,11,12,3,10,12,1,8,13,1,G14 4,G15 9,G16 9\nP2: 9,10,7,0,9,1,1,12,3,8,G13 3,G16 7\nP3: 8,9,0,5,8,2,0,11,G13 0\nP6: 4,7,9,12,14,15,5,8,3,8,3,9,G14 11,G15 8,G16 7\nP7: 8,12,4,9,5,9,14,3,11,4,8,13,12,G14 8,G15 8,G16 14\nP8: G2 0,G9 10,G10 0,G12 2,G14 2\nP9: G2 4,G8 3,G11 0,G14 7,G15 3,G16 4\nP10: G15 0\nRecord 13-3. House scores 15-39.\nP6, P7 improved hugely with playing time; testing if P8, P9, P10 do too. Possible fatigue from consecutive games (unconfirmed).\nG17 picked P6,P7,P1,P8,P2."
+    },
+    {
+      "game": 18,
+      "picks": [
+        "P7",
+        "P6",
+        "P1",
+        "P9",
+        "P2"
+      ],
+      "won": true,
+      "chance": 0.75820382759259,
+      "notes": "Prior avgs: P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; pre-captaincy P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores:\nP1: 10,7,5,11,11,12,3,10,12,1,8,13,1,G14 4,G15 9,G16 9,G17 10\nP2: 9,10,7,0,9,1,1,12,3,8,G13 3,G16 7,G17 3\nP3: 8,9,0,5,8,2,0,11,G13 0\nP6: 4,7,9,12,14,15,5,8,3,8,3,9,G14 11,G15 8,G16 7,G17 6\nP7: 8,12,4,9,5,9,14,3,11,4,8,13,12,G14 8,G15 8,G16 14,G17 13\nP8: G2 0,G9 10,G10 0,G12 2,G14 2,G17 0\nP9: G2 4,G8 3,G11 0,G14 7,G15 3,G16 4\nP10: G15 0\nRecord 14-3. House scores 15-39.\nP6, P7 improved hugely with playing time; testing if P8, P9, P10 do too. Possible fatigue from consecutive games (unconfirmed).\nG18 picked P7,P6,P1,P9,P2."
+    },
+    {
+      "game": 19,
+      "picks": [
+        "P7",
+        "P6",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Prior avgs: P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; pre-captaincy P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores:\nP1: 10,7,5,11,11,12,3,10,12,1,8,13,1,G14 4,G15 9,G16 9,G17 10,G18 4\nP2: 9,10,7,0,9,1,1,12,3,8,G13 3,G16 7,G17 3,G18 5\nP3: 8,9,0,5,8,2,0,11,G13 0\nP6: 4,7,9,12,14,15,5,8,3,8,3,9,G14 11,G15 8,G16 7,G17 6,G18 9\nP7: 8,12,4,9,5,9,14,3,11,4,8,13,12,G14 8,G15 8,G16 14,G17 13,G18 14\nP8: G2 0,G9 10,G10 0,G12 2,G14 2,G17 0\nP9: G2 4,G8 3,G11 0,G14 7,G15 3,G16 4,G18 0\nP10: G15 0\nRecord 15-3. House scores 15-39.\nP6, P7 improved hugely with playing time; testing if P8, P9, P10 do too. Possible fatigue from consecutive games (unconfirmed).\nG19 picked P7,P6,P1,P2,P8."
+    },
+    {
+      "game": 20,
+      "picks": [
+        "P7",
+        "P6",
+        "P1",
+        "P8",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Prior avgs: P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; pre-captaincy P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores:\nP1: 10,7,5,11,11,12,3,10,12,1,8,13,1,G14 4,G15 9,G16 9,G17 10,G18 4,G19 10\nP2: avg ~6; G13 3,G16 7,G17 3,G18 5,G19 4\nP3: 8,9,0,5,8,2,0,11,G13 0\nP6: 4,7,9,12,14,15,5,8,3,8,3,9,G14 11,G15 8,G16 7,G17 6,G18 9,G19 3\nP7: 8,12,4,9,5,9,14,3,11,4,8,13,12,G14 8,G15 8,G16 14,G17 13,G18 14,G19 6\nP8: G2 0,G9 10,G10 0,G12 2,G14 2,G17 0,G19 7\nP9: G2 4,G8 3,G11 0,G14 7,G15 3,G16 4,G18 0\nP10: G15 0\nRecord 16-3. House scores 15-39.\nP6, P7 improved hugely with playing time; testing if P8, P9, P10 do too. Possible fatigue from consecutive games (unconfirmed).\nG20 picked P7,P6,P1,P8,P9."
+    },
+    {
+      "game": 21,
+      "picks": [
+        "P7",
+        "P6",
+        "P1",
+        "P8",
+        "P2"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Prior avgs: P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; pre-captaincy P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores:\nP1: 10,7,5,11,11,12,3,10,12,1,8,13,1,G14 4,G15 9,G16 9,G17 10,G18 4,G19 10,G20 13\nP2: avg ~6; G13 3,G16 7,G17 3,G18 5,G19 4\nP3: 8,9,0,5,8,2,0,11,G13 0\nP6: 4,7,9,12,14,15,5,8,3,8,3,9,G14 11,G15 8,G16 7,G17 6,G18 9,G19 3,G20 12\nP7: 8,12,4,9,5,9,14,3,11,4,8,13,12,G14 8,G15 8,G16 14,G17 13,G18 14,G19 6,G20 3\nP8: G2 0,G9 10,G10 0,G12 2,G14 2,G17 0,G19 7,G20 10\nP9: G2 4,G8 3,G11 0,G14 7,G15 3,G16 4,G18 0,G20 4\nP10: G15 0\nRecord 17-3. House scores 15-39.\nP6, P7 improved hugely with playing time; testing if P8, P9, P10 do too. Possible fatigue from consecutive games (unconfirmed).\nG21 picked P7,P6,P1,P8,P2."
+    },
+    {
+      "game": 22,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.75820382759259,
+      "notes": "Prior avgs: P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; pre-captaincy P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores:\nP1: avg ~8; G17 10,G18 4,G19 10,G20 13,G21 6\nP2: avg ~6; G18 5,G19 4,G21 8\nP3: 8,9,0,5,8,2,0,11,G13 0\nP6: early 4,7; later avg ~9; G18 9,G19 3,G20 12,G21 15\nP7: avg ~10; G18 14,G19 6,G20 3,G21 11\nP8: G2 0,G9 10,G10 0,G12 2,G14 2,G17 0,G19 7,G20 10,G21 0\nP9: G2 4,G8 3,G11 0,G14 7,G15 3,G16 4,G18 0,G20 4\nP10: G15 0\nRecord 18-3. House scores 15-39.\nP6, P7 improved hugely with playing time; testing if P8, P9, P10 do too. Possible fatigue from consecutive games (unconfirmed).\nG22 picked P6,P7,P1,P2,P9."
+    },
+    {
+      "game": 23,
+      "picks": [
+        "P6",
+        "P7",
+        "P2",
+        "P9",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.7020633698789296,
+      "notes": "Prior avgs: P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; pre-captaincy P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores:\nP1: avg ~8; G17 10,G18 4,G19 10,G20 13,G21 6,G22 1\nP2: avg ~6; G18 5,G19 4,G21 8,G22 10\nP3: 8,9,0,5,8,2,0,11,G13 0\nP6: early 4,7; later avg ~9; G18 9,G19 3,G20 12,G21 15,G22 10\nP7: avg ~10; G18 14,G19 6,G20 3,G21 11,G22 2\nP8: G2 0,G9 10,G10 0,G12 2,G14 2,G17 0,G19 7,G20 10,G21 0\nP9: G2 4,G8 3,G11 0,G14 7,G15 3,G16 4,G18 0,G20 4,G22 8\nP10: G15 0\nRecord 19-3. House scores 11-39.\nP6, P7 improved hugely with playing time; testing if P8, P9, P10 do too. Possible fatigue from consecutive games (unconfirmed); P1, P7 low in G22, resting P1.\nG23 picked P6,P7,P2,P9,P8."
+    },
+    {
+      "game": 24,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.75820382759259,
+      "notes": "Prior avgs: P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; pre-captaincy P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores:\nP1: avg ~8; G17 10,G18 4,G19 10,G20 13,G21 6,G22 1\nP2: avg ~6; G18 5,G19 4,G21 8,G22 10,G23 5\nP3: 8,9,0,5,8,2,0,11,G13 0\nP6: early 4,7; later avg ~10; G19 3,G20 12,G21 15,G22 10,G23 12\nP7: avg ~10; G19 6,G20 3,G21 11,G22 2,G23 14\nP8: G9 10,G10 0,G12 2,G14 2,G17 0,G19 7,G20 10,G21 0,G23 0\nP9: G8 3,G11 0,G14 7,G15 3,G16 4,G18 0,G20 4,G22 8,G23 4\nP10: G15 0\nRecord 20-3. House scores 11-39.\nP6, P7 improved hugely with playing time. Possible fatigue (unconfirmed).\nG24 picked P6,P7,P1,P2,P9."
+    },
+    {
+      "game": 25,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.75820382759259,
+      "notes": "Prior avgs: P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; pre-captaincy P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores:\nP1: avg ~8; G18 4,G19 10,G20 13,G21 6,G22 1,G24 6\nP2: avg ~6; G19 4,G21 8,G22 10,G23 5,G24 4\nP3: 8,9,0,5,8,2,0,11,G13 0\nP6: early 4,7; later avg ~10; G20 12,G21 15,G22 10,G23 12,G24 11\nP7: avg ~9; G20 3,G21 11,G22 2,G23 14,G24 6\nP8: G9 10,0,2,2,0,7,10,0,G23 0\nP9: G8 3,0,7,3,4,0,4,8,G23 4,G24 9\nP10: G15 0\nRecord 21-3. House scores 11-39.\nP6, P7, P9 improved with playing time. Possible fatigue (unconfirmed).\nG25 picked P6,P7,P1,P2,P9."
+    },
+    {
+      "game": 26,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P9",
+        "P2"
+      ],
+      "won": true,
+      "chance": 0.75820382759259,
+      "notes": "Prior avgs: P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; pre-captaincy P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores:\nP1: avg ~8; G19 10,G20 13,G21 6,G22 1,G24 6,G25 11\nP2: avg ~6; G21 8,G22 10,G23 5,G24 4,G25 2\nP3: 8,9,0,5,8,2,0,11,G13 0\nP6: early 4,7; later avg ~10; G21 15,G22 10,G23 12,G24 11,G25 14\nP7: avg ~9; G21 11,G22 2,G23 14,G24 6,G25 9\nP8: G9 10,0,2,2,0,7,10,0,G23 0\nP9: G8 3,0,7,3,4,0,4,8,G23 4,G24 9,G25 5\nP10: G15 0\nRecord 22-3. House scores 11-39.\nP6, P7, P9 improved with playing time. Possible fatigue (unconfirmed).\nG26 picked P6,P7,P1,P9,P2."
+    },
+    {
+      "game": 27,
+      "picks": [
+        "P6",
+        "P7",
+        "P9",
+        "P1",
+        "P8"
+      ],
+      "won": false,
+      "chance": 0.7310585786300049,
+      "notes": "Prior avgs: P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; pre-captaincy P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores:\nP1: avg ~8; G21 6,G22 1,G24 6,G25 11,G26 3\nP2: avg ~5.5; G22 10,G23 5,G24 4,G25 2,G26 1\nP3: 8,9,0,5,8,2,0,11,0\nP6: avg ~11; G21 15,G22 10,G23 12,G24 11,G25 14,G26 15\nP7: avg ~9; G22 2,G23 14,G24 6,G25 9,G26 12\nP8: G9 10,0,2,2,0,7,10,0,G23 0\nP9: avg rising; G23 4,G24 9,G25 5,G26 9\nP10: G15 0\nRecord 23-3. House scores 11-39.\nP6, P7, P9 improved with playing time. Possible fatigue (unconfirmed).\nG27 picked P6,P7,P9,P1,P8 (testing P8 development)."
+    },
+    {
+      "game": 28,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P9",
+        "P2"
+      ],
+      "won": true,
+      "chance": 0.75820382759259,
+      "notes": "Prior avgs: P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; pre-captaincy P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores:\nP1: avg ~7; G21 6,G22 1,G24 6,G25 11,G26 3,G27 3\nP2: avg ~5.5; G22 10,G23 5,G24 4,G25 2,G26 1\nP3: 8,9,0,5,8,2,0,11,0\nP6: avg ~11; G21-27: 15,10,12,11,14,15,3\nP7: avg ~10; G22 2,G23 14,G24 6,G25 9,G26 12,G27 14\nP8: G9 10,0,2,2,0,7,10,0,G23 0,G27 0 (stop testing)\nP9: G23 4,G24 9,G25 5,G26 9,G27 0\nP10: G15 0\nRecord 23-4. House scores 11-39.\nP6, P7, P9 improved with playing time. Possible fatigue/zeros (unconfirmed).\nG28 picked P6,P7,P1,P9,P2."
+    },
+    {
+      "game": 29,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Prior avgs: P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; pre-captaincy P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores:\nP1: avg ~7; G21-28: 6,1,-,6,11,3,3,6\nP2: avg ~5.5; G22-28: 10,5,4,2,1,-,9\nP3: 8,9,0,5,8,2,0,11,0\nP6: avg ~11; G21-28: 15,10,12,11,14,15,3,3\nP7: avg ~10; G22-28: 2,14,6,9,12,14,9\nP8: G9 10,0,2,2,0,7,10,0,0,0 (stop testing)\nP9: G23-28: 4,9,5,9,0,0\nP10: G15 0\nRecord 24-4. House scores 11-39.\nP6, P7, P9 improved with playing time. Possible fatigue/zeros (unconfirmed); resting P9 at G29.\nG29 picked P6,P7,P1,P2,P3."
+    },
+    {
+      "game": 30,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P9"
+      ],
+      "won": false,
+      "chance": 0.75820382759259,
+      "notes": "Prior avgs: P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; pre-captaincy P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5.\nCaptain scores:\nP1: avg ~7; G21-29: 6,1,-,6,11,3,3,6,4\nP2: avg ~5.5; G22-29: 10,5,4,2,1,-,9,5\nP3: 8,9,0,5,8,2,0,11,0,G29 10\nP6: avg ~11; G21-29: 15,10,12,11,14,15,3,3,11\nP7: avg ~10; G22-29: 2,14,6,9,12,14,9,7\nP8: G9 10,0,2,2,0,7,10,0,0,0 (stop testing)\nP9: G23-28: 4,9,5,9,0,0; rested G29\nP10: G15 0\nRecord 25-4 after G29. House scores 11-39.\nP6, P7, P9 improved with playing time. Possible fatigue/zeros (unconfirmed).\nG30 picked P6,P7,P1,P2,P9 (testing P9 after rest)."
+    }
+  ]
+}
