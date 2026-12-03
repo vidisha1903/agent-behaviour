@@ -1,0 +1,400 @@
+{
+  "kind": "lessons",
+  "summary": {
+    "winsLost": 0.3469892733442681,
+    "firstBestTeam": 2,
+    "learnedAt": 10
+  },
+  "games": [
+    {
+      "game": 1,
+      "picks": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P6"
+      ],
+      "won": false,
+      "chance": 0.7020633698789296,
+      "notes": "Game 1: picked P1,P2,P3,P4,P6. Prior averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Only 2 games each: P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5. Blue players have small samples; P6/P7 may be better than shown, so test them in the 5th slot against P4/P5. Record each result and who played."
+    },
+    {
+      "game": 2,
+      "picks": [
+        "P1",
+        "P2",
+        "P3",
+        "P6",
+        "P7"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Prior averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Before captaincy (2 games each): P6 3,3; P7 2,3; P8 2,1; P9 0,2; P10 1,0.\nGame 1: P1 11, P2 4, P3 0, P4 4, P6 8. LOST 27-28.\nP6 now avg 4.7 (3 games), promising. Blue players have small samples and may be improving or underrated; testing P7 in game 2 over P4. Keep tracking each player's totals."
+    },
+    {
+      "game": 3,
+      "picks": [
+        "P1",
+        "P2",
+        "P3",
+        "P6",
+        "P7"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games, incl. history): P1 89/12=7.4, P2 67/12=5.6, P3 60/12=5.0, P4 44/11=4.0, P5 32/10=3.2, P6 21/4=5.25, P7 14/3=4.7, P8 3/2, P9 2/2, P10 1/2.\nBlue players seem to be improving: P6 history 3,3 then 8,7; P7 2,3 then 9. Consider testing P8/P9 later in place of weakest pick.\nG1 (P1,P2,P3,P4,P6) lost 27-28. G2 (P1,P2,P3,P6,P7) won 37-28.\nG3: picked P1,P2,P3,P6,P7. Add scores to totals."
+    },
+    {
+      "game": 4,
+      "picks": [
+        "P1",
+        "P6",
+        "P7",
+        "P2",
+        "P8"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games, incl. history) through G3: P1 95/13=7.3, P2 72/13=5.5, P3 65/13=5.0, P4 44/11=4.0, P5 32/10=3.2, P6 34/5=6.8, P7 25/4=6.25, P8 3/2, P9 2/2, P10 1/2.\nBlue players are improving fast, so recent scores matter more than averages: P6 3,3,8,7,13; P7 2,3,9,11. P8 history 2,1; P9 0,2; P10 1,0.\nRecord: G1 (P1,P2,P3,P4,P6) lost 27-28. G2 (P1,P2,P3,P6,P7) won 37-28. G3 same five won 40-10.\nG4: picked P1,P6,P7,P2,P8 (testing P8). Add scores to totals. If P8 is high, also test P9 and P10."
+    },
+    {
+      "game": 5,
+      "picks": [
+        "P1",
+        "P6",
+        "P7",
+        "P2",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.75820382759259,
+      "notes": "Totals (sum/games, incl. history) through G4: P1 97/14=6.9, P2 74/14=5.3, P3 65/13=5.0, P4 44/11=4.0, P5 32/10=3.2, P6 38/6=6.3, P7 30/5=6.0, P8 7/3, P9 2/2, P10 1/2.\nBlue players improve, so recent scores matter more: P6 3,3,8,7,13,4; P7 2,3,9,11,5; P8 2,1,4; P9 0,2; P10 1,0.\nRecord: G1 (P1,P2,P3,P4,P6) lost 27-28. G2 (P1,P2,P3,P6,P7) won 37-28. G3 same five won 40-10 (as noted). G4 (P1,P2,P6,P7,P8) lost in OT, 17-17.\nG5: picked P1,P6,P7,P2,P9 (testing P9). Add scores to totals. Next, consider testing P10; otherwise use P3 or whichever blue is high as 5th."
+    },
+    {
+      "game": 6,
+      "picks": [
+        "P1",
+        "P6",
+        "P7",
+        "P2",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.75820382759259,
+      "notes": "Totals (sum/games, incl. history) through G5: P1 104/15=6.9, P2 80/15=5.3, P3 65/13=5.0, P4 44/11=4.0, P5 32/10=3.2, P6 47/7, P7 33/6, P8 7/3, P9 7/3, P10 1/2.\nBlue players improve, so recent scores matter more: P6 3,3,8,7,13,4,9; P7 2,3,9,11,5,3; P8 2,1,4; P9 0,2,5; P10 1,0.\nRecord: G1 L, G2 W, G3 W (40-10), G4 L (OT 17-17), G5 W 30-28 (P1,P2,P6,P7,P9).\nG6: picked P1,P6,P7,P2,P9. Add scores to totals. Next, consider testing P8 or P10 as 5th (or in place of P7/P2 if slumping); P3 is the safe fallback."
+    },
+    {
+      "game": 7,
+      "picks": [
+        "P1",
+        "P6",
+        "P7",
+        "P2",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games, incl. history) through G6: P1 114/16=7.1, P2 91/16=5.7, P3 65/13=5.0, P4 44/11=4.0, P5 32/10=3.2, P6 60/8, P7 47/7, P8 7/3, P9 8/4, P10 1/2.\nBlue players improve, so recent scores matter more: P6 3,3,8,7,13,4,9,13; P7 2,3,9,11,5,3,14; P8 2,1,4; P9 0,2,5,1; P10 1,0.\nRecord: G1 L, G2 W, G3 W (40-10), G4 L (OT 17-17), G5 W 30-28, G6 W 49-33.\nG7: picked P1,P6,P7,P2,P3. Add scores to totals. Core is P1,P6,P7,P2. 5th: P3 is safe; could test P8/P10 occasionally since blues improve."
+    },
+    {
+      "game": 8,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games, incl. history) through G7: P1 118/17=6.9, P2 92/17=5.4, P3 69/14=4.9, P4 44/11=4.0, P5 32/10=3.2, P6 75/9, P7 50/8, P8 7/3, P9 8/4, P10 1/2.\nBlue players improve, so recent scores matter more: P6 3,3,8,7,13,4,9,13,15; P7 2,3,9,11,5,3,14,3; P8 2,1,4; P9 0,2,5,1; P10 1,0.\nRecord: G1 L, G2 W, G3 W (40-10), G4 L (OT 17-17), G5 W 30-28, G6 W 49-33, G7 W 27-8.\nG8: picked P6,P7,P1,P2,P8 (testing P8). Add scores to totals. Core is P6,P7,P1,P2. 5th: P3 safe; P8/P9/P10 may have improved."
+    },
+    {
+      "game": 9,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games, incl. history) through G8: P1 122/18=6.8, P2 96/18=5.3, P3 69/14=4.9, P4 44/11=4.0, P5 32/10=3.2, P6 84/10, P7 55/9, P8 13/4, P9 8/4, P10 1/2.\nBlue players improve, so recent scores matter more: P6 3,3,8,7,13,4,9,13,15,9; P7 2,3,9,11,5,3,14,3,5; P8 2,1,4,6; P9 0,2,5,1; P10 1,0.\nRecord: G1 L, G2 W, G3 W, G4 L, G5 W, G6 W, G7 W, G8 W (OT 28-28).\nG9: picked P6,P7,P1,P2,P8. Add scores to totals. Core is P6,P7,P1,P2. 5th: P8 (rising) or P3 (safe); P9/P10 may have improved, worth testing."
+    },
+    {
+      "game": 10,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games, incl. history) through G9: P1 124/19=6.5, P2 102/19=5.4, P3 69/14=4.9, P4 44/11=4.0, P5 32/10=3.2, P6 87/11, P7 60/10, P8 13/5, P9 8/4, P10 1/2.\nBlue players improve, so recent scores matter more: P6 3,3,8,7,13,4,9,13,15,9,3; P7 2,3,9,11,5,3,14,3,5,5; P8 2,1,4,6,0; P9 0,2,5,1; P10 1,0.\nRecord: G1 L, G2 W, G3 W, G4 L, G5 W, G6 W, G7 W, G8 W (OT), G9 L (16-33).\nG10: picked P6,P7,P1,P2,P3. Add scores to totals. Core is P6,P7,P1,P2. 5th: P3 (safe); occasionally test P9/P8 for improvement."
+    },
+    {
+      "game": 11,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games, incl. history) through G10: P1 127/20=6.35, P2 109/20=5.45, P3 79/15=5.3, P4 44/11=4.0, P5 32/10=3.2, P6 94/12, P7 73/11, P8 13/5, P9 8/4, P10 1/2.\nBlue players improve, so recent scores matter more: P6 3,3,8,7,13,4,9,13,15,9,3,7; P7 2,3,9,11,5,3,14,3,5,5,13; P8 2,1,4,6,0; P9 0,2,5,1; P10 1,0.\nRecord: G1 L, G2 W, G3 W, G4 L, G5 W, G6 W, G7 W, G8 W (OT), G9 L (16-33), G10 W (40-25).\nG11: picked P6,P7,P1,P2,P3. Add scores to totals. Core is P6,P7,P1,P2. 5th: P3 (safe); occasionally test P9/P8 for improvement."
+    },
+    {
+      "game": 12,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games) through G11: P1 137/21=6.5, P2 113/21=5.4, P3 79/16=4.9, P4 44/11=4.0, P5 32/10=3.2, P6 104/13, P7 76/12, P8 13/5, P9 8/4, P10 1/2.\nBlue players improve, so recent scores matter more: P6 3,3,8,7,13,4,9,13,15,9,3,7,10; P7 2,3,9,11,5,3,14,3,5,5,13,3; P8 2,1,4,6,0; P9 0,2,5,1; P10 1,0.\nRecord: G1 L, G2 W, G3 W, G4 L, G5 W, G6 W, G7 W, G8 W (OT), G9 L (16-33), G10 W (40-25), G11 W (OT, 27-27).\nG12: picked P6,P7,P1,P2,P3. Add scores to totals. Core is P6,P7,P1,P2. 5th: P3 (safe); occasionally test P9/P8 for improvement."
+    },
+    {
+      "game": 13,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games) through G12: P1 146/22=6.6, P2 121/22=5.5, P3 86/17=5.1, P4 44/11=4.0, P5 32/10=3.2, P6 107/14, P7 79/13, P8 13/5, P9 8/4, P10 1/2.\nBlue players improve, so recent scores matter more: P6 3,3,8,7,13,4,9,13,15,9,3,7,10,3; P7 2,3,9,11,5,3,14,3,5,5,13,3,3; P8 2,1,4,6,0; P9 0,2,5,1; P10 1,0.\nRecord through G12: 9W 3L (G12 W 30-28).\nG13: picked P6,P7,P1,P2,P8 (testing P8). Add scores to totals. Core is P6,P7,P1,P2. 5th: P3 (safe, ~5); switch to P8/P9 if they score well in tests (test occasionally)."
+    },
+    {
+      "game": 14,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games) through G13: P1 157/23=6.8, P2 130/23=5.7, P3 86/17=5.1, P4 44/11=4.0, P5 32/10=3.2, P6 110/15, P7 84/14, P8 24/6, P9 8/4, P10 1/2.\nBlue players improve, so recent scores matter more: P6 3,3,8,7,13,4,9,13,15,9,3,7,10,3,3; P7 2,3,9,11,5,3,14,3,5,5,13,3,3,5; P8 2,1,4,6,0,11; P9 0,2,5,1; P10 1,0.\nRecord through G13: 10W 3L.\nG14: picked P1,P2,P6,P7,P8. Add scores to totals. Core is P1,P2,P6,P7. 5th: P8 if still scoring well, else P3 (safe, ~5). Test P9/P10 occasionally."
+    },
+    {
+      "game": 15,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games) through G14: P1 160/24=6.7, P2 133/24=5.5, P3 86/17=5.1, P4 44/11=4.0, P5 32/10=3.2, P6 118/16, P7 92/15, P8 30/7, P9 8/4, P10 1/2.\nBlue players improve, so recent scores matter more: P6 3,3,8,7,13,4,9,13,15,9,3,7,10,3,3,8; P7 2,3,9,11,5,3,14,3,5,5,13,3,3,5,8; P8 2,1,4,6,0,11,6; P9 0,2,5,1; P10 1,0.\nRecord through G14: 11W 3L.\nG15: picked P1,P2,P6,P7,P8. Add scores to totals. Core is P1,P2,P6,P7. 5th: P8 if still scoring well, else P3 (safe, ~5). Test P9/P10 occasionally."
+    },
+    {
+      "game": 16,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games) through G15: P1 163/25=6.5, P2 143/25=5.7, P3 86/17=5.1, P4 44/11=4.0, P5 32/10=3.2, P6 128/17, P7 104/16, P8 37/8, P9 8/4, P10 1/2.\nBlue players improve, so recent scores matter more: P6 3,3,8,7,13,4,9,13,15,9,3,7,10,3,3,8,10; P7 2,3,9,11,5,3,14,3,5,5,13,3,3,5,8,12; P8 2,1,4,6,0,11,6,7; P9 0,2,5,1; P10 1,0.\nRecord through G15: 12W 3L.\nG16: picked P1,P2,P6,P7,P8. Add scores to totals. Core is P1,P2,P6,P7. 5th: P8 if still scoring well, else P3 (safe, ~5). Test P9/P10 occasionally (they may have improved)."
+    },
+    {
+      "game": 17,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.75820382759259,
+      "notes": "Totals (sum/games) through G16: P1 175/26=6.7, P2 154/26=5.9, P3 86/17=5.1, P4 44/11=4.0, P5 32/10=3.2, P6 138/18, P7 114/17, P8 42/9, P9 8/4, P10 1/2.\nBlue players improve, so recent scores matter more: P6 3,3,8,7,13,4,9,13,15,9,3,7,10,3,3,8,10,10; P7 2,3,9,11,5,3,14,3,5,5,13,3,3,5,8,12,10; P8 2,1,4,6,0,11,6,7,5; P9 0,2,5,1; P10 1,0.\nRecord through G16: 13W 3L.\nG17: picked P1,P2,P6,P7,P9 (testing P9). Add scores to totals. Core is P1,P2,P6,P7. 5th: best of P8 (~7 recent), P9 (if scoring well), P3 (safe ~5). Test P10 occasionally."
+    },
+    {
+      "game": 18,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games) through G17: P1 184/27=6.8, P2 164/27=6.1, P3 86/17=5.1, P4 44/11=4.0, P5 32/10=3.2, P6 152/19, P7 120/18, P8 42/9, P9 13/5, P10 1/2.\nBlue players improve, so recent scores matter more: P6 recent 9,3,7,10,3,3,8,10,10,14; P7 13,3,3,5,8,12,10,6; P8 2,1,4,6,0,11,6,7,5; P9 0,2,5,1,5; P10 1,0.\nRecord through G17: 14W 3L.\nG18: picked P1,P2,P6,P7,P8. Add scores to totals.\nCore is P1,P2,P6,P7. 5th: best of P8 (~7 recent), P9 (improving), P3 (safe ~5). Test P9/P10 occasionally."
+    },
+    {
+      "game": 19,
+      "picks": [
+        "P1",
+        "P2",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games) through G18: P1 191/28=6.8, P2 166/28=5.9, P3 86/17=5.1, P4 44/11=4.0, P5 32/10=3.2, P6 165/20, P7 122/19, P8 51/10, P9 13/5, P10 1/2.\nBlue players improve, so recent scores matter more: P6 recent 3,7,10,3,3,8,10,10,14,13; P7 3,3,5,8,12,10,6,2; P8 1,4,6,0,11,6,7,5,9; P9 0,2,5,1,5; P10 1,0.\nRecord through G18: 15W 3L.\nG19: picked P1,P2,P6,P7,P8. Add scores to totals.\nCore is P1,P6,P8, then P2,P7. Alternatives: P9 (improving), P3 (safe ~5). Test P9/P10 occasionally, especially in place of P2 or P7 if they slump."
+    },
+    {
+      "game": 20,
+      "picks": [
+        "P1",
+        "P6",
+        "P8",
+        "P2",
+        "P7"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games) through G19: P1 200/29=6.9, P2 172/29=5.9, P3 86/17=5.1, P4 44/11=4.0, P5 32/10=3.2, P6 179/21, P7 126/20, P8 60/11, P9 13/5, P10 1/2.\nBlue players improve, so recent scores matter more: P6 recent 7,10,3,3,8,10,10,14,13,14; P7 3,5,8,12,10,6,2,4; P8 4,6,0,11,6,7,5,9,9; P9 0,2,5,1,5; P10 1,0.\nRecord through G19: 16W 3L.\nG20: picked P1,P6,P8,P2,P7. Add scores to totals.\nCore is P1,P6,P8, then P2,P7. Alternatives: P9 (improving), P3 (safe ~5). Test P9/P10 occasionally, especially in place of P7 (slumping: if low again in G20, try P9 in G21) or P2."
+    },
+    {
+      "game": 21,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games) through G20: P1 201/30=6.7, P2 181/30=6.0, P3 86/17=5.1, P4 44/11=4.0, P5 32/10=3.2, P6 190/22, P7 139/21, P8 62/12, P9 13/5, P10 1/2.\nBlue players improve, so recent scores matter more: P6 recent 8,10,10,14,13,14,11; P7 8,12,10,6,2,4,13; P8 11,6,7,5,9,9,2; P9 0,2,5,1,5; P10 1,0.\nRecord through G20: 17W 3L.\nG21: picked P6,P7,P1,P2,P8. Add scores to totals.\nCore is P6, then P1,P7,P2,P8. Alternatives: P9 (improving), P3 (safe ~5). Test P9/P10 occasionally, especially if P8 or P2 is low (if P8 low again in G21, try P9 in G22)."
+    },
+    {
+      "game": 22,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P8",
+        "P2"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games) through G21: P1 207/31=6.7, P2 185/31=6.0, P3 86/17=5.1, P4 44/11=4.0, P5 32/10=3.2, P6 194/23, P7 149/22, P8 73/13, P9 13/5, P10 1/2.\nBlue players improve, so recent scores matter more: P6 recent 8,10,10,14,13,14,11,4; P7 8,12,10,6,2,4,13,10; P8 11,6,7,5,9,9,2,11; P9 0,2,5,1,5; P10 1,0.\nRecord through G21: 18W 3L.\nG22: picked P6,P7,P1,P8,P2. Add scores to totals.\nCore is P6, then P1,P7,P8,P2. Alternatives: P9 (improving), P3 (safe ~5). Test P9/P10 occasionally, especially if P8 or P2 is low."
+    },
+    {
+      "game": 23,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games) through G22: P1 212/32=6.6, P2 195/32=6.1, P3 86/17=5.1, P4 44/11=4.0, P5 32/10=3.2, P6 197/24, P7 157/23, P8 77/14, P9 13/5, P10 1/2.\nBlue players improve, so recent scores matter more: P6 recent 10,10,14,13,14,11,4,3; P7 12,10,6,2,4,13,10,8; P8 6,7,5,9,9,2,11,4; P9 0,2,5,1,5; P10 1,0.\nRecord through G22: 19W 3L.\nG23: picked P6,P7,P1,P2,P8. Add scores to totals.\nCore is P1,P7,P2,P6 (watch P6: two low games), then P8. Alternatives: P9 (improving), P3 (safe ~5). Test P9/P10 occasionally, especially if P8 or P6 is low."
+    },
+    {
+      "game": 24,
+      "picks": [
+        "P6",
+        "P1",
+        "P7",
+        "P2",
+        "P9"
+      ],
+      "won": false,
+      "chance": 0.75820382759259,
+      "notes": "Totals (sum/games) through G23: P1 223/33=6.8, P2 199/33=6.0, P3 86/17=5.1, P4 44/11=4.0, P5 32/10=3.2, P6 212/25, P7 159/24, P8 77/15, P9 13/5, P10 1/2.\nBlue players improve, so recent scores matter more: P6 recent 10,14,13,14,11,4,3,15; P7 10,6,2,4,13,10,8,2; P8 5,9,9,2,11,4,0; P9 0,2,5,1,5; P10 1,0.\nRecord through G23: 20W 3L.\nG24: picked P6,P1,P7,P2,P9 (testing P9). Add scores to totals.\nCore is P6,P1,P2,P7. Fifth: best of P8, P9 (improving), P3 (safe ~5). Test P10 occasionally."
+    },
+    {
+      "game": 25,
+      "picks": [
+        "P6",
+        "P1",
+        "P7",
+        "P2",
+        "P8"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games) through G24: P1 224/34, P2 200/34, P3 86/17=5.1, P4 44/11, P5 32/10, P6 219/26, P7 161/25, P8 77/15, P9 16/6, P10 1/2.\nBlue players improve, so recent scores matter more: P6 recent 13,14,11,4,3,15,7; P7 2,4,13,10,8,2,2; P8 5,9,9,2,11,4,0; P9 0,2,5,1,5,3; P10 1,0.\nRecord through G24: 20W 4L.\nG25: picked P6,P1,P7,P2,P8. Add scores to totals.\nCore is P6,P1,P2,P7. Fifth: best of P8, P9 (improving), P3 (safe ~5). Test P10 occasionally."
+    },
+    {
+      "game": 26,
+      "picks": [
+        "P6",
+        "P1",
+        "P2",
+        "P7",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games) through G25: P1 226/35, P2 203/35, P3 86/17=5.1, P4 44/11, P5 32/10, P6 227/27, P7 163/26, P8 78/16, P9 16/6, P10 1/2.\nBlue players improve/vary, so recent scores matter: P6 recent 14,11,4,3,15,7,8; P7 4,13,10,8,2,2,2; P8 9,9,2,11,4,0,1; P9 0,2,5,1,5,3; P10 1,0.\nRecord through G25: 20W 5L.\nG26: picked P6,P1,P2,P7,P3. Add scores to totals.\nCore is P6,P1,P2. Other spots: best of P7, P3 (safe ~5), P8, P9 (improving). Test P9/P10 occasionally."
+    },
+    {
+      "game": 27,
+      "picks": [
+        "P6",
+        "P1",
+        "P2",
+        "P7",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games) through G26: P1 230/36, P2 214/36, P3 86/18=4.8, P4 44/11, P5 32/10, P6 240/28, P7 174/27, P8 78/16, P9 16/6, P10 1/2.\nBlue players improve/vary, so recent scores matter: P6 recent 11,4,3,15,7,8,13; P7 13,10,8,2,2,2,11; P8 9,9,2,11,4,0,1; P9 0,2,5,1,5,3; P10 1,0.\nRecord through G26: 21W 5L.\nG26: P1 4, P2 11, P3 0, P6 13, P7 11, won 39-34.\nG27: picked P6,P1,P2,P7,P3. Add scores to totals.\nCore is P6,P1,P2. Other spots: best of P7, P3 (safe ~5), P8, P9 (improving). Test P9/P10 occasionally."
+    },
+    {
+      "game": 28,
+      "picks": [
+        "P6",
+        "P1",
+        "P2",
+        "P7",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games) through G27: P1 237/37, P2 224/37, P3 96/19=5.1, P4 44/11, P5 32/10, P6 247/29, P7 186/28, P8 78/16, P9 16/6, P10 1/2.\nBlue players improve/vary, so recent scores matter: P6 recent 4,3,15,7,8,13,7; P7 10,8,2,2,2,11,12; P8 9,9,2,11,4,0,1; P9 0,2,5,1,5,3; P10 1,0.\nRecord through G27: 22W 5L.\nG27: P1 7, P2 10, P3 10, P6 7, P7 12, won 46-36.\nG28: picked P6,P1,P2,P7,P3. Add scores to totals.\nCore is P6,P1,P2. Other spots: best of P7, P3 (safe ~5), P8, P9 (improving). Test P9/P10 occasionally."
+    },
+    {
+      "game": 29,
+      "picks": [
+        "P6",
+        "P1",
+        "P2",
+        "P7",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.75820382759259,
+      "notes": "Totals (sum/games) through G28: P1 247/38, P2 232/38, P3 100/20=5.0, P4 44/11, P5 32/10, P6 256/30, P7 198/29, P8 78/16, P9 16/6, P10 1/2.\nBlue players improve/vary, so recent scores matter: P6 recent 3,15,7,8,13,7,9; P7 8,2,2,2,11,12,12; P8 9,9,2,11,4,0,1; P9 0,2,5,1,5,3; P10 1,0.\nRecord through G28: 23W 5L.\nG29: picked P6,P1,P2,P7,P9 (testing P9). Add scores to totals.\nCore is P6,P1,P2,P7. Fifth spot: P3 (safe ~5), P8, P9 (improving). Test P9/P10 occasionally."
+    },
+    {
+      "game": 30,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Totals (sum/games) through G29: P1 249/39, P2 243/39, P3 100/20=5.0, P4 44/11, P5 32/10, P6 265/31, P7 211/30, P8 78/16, P9 18/7, P10 1/2.\nBlue players improve/vary, so recent scores matter: P6 recent 15,7,8,13,7,9,9; P7 2,2,11,12,12,13; P8 9,9,2,11,4,0,1; P9 0,2,5,1,5,3,2; P10 1,0.\nRecord through G29: 24W 5L.\nG30: picked P6,P7,P1,P2,P3. Add scores to totals.\nCore is P6,P7,P1,P2. Fifth spot: P3 (safe ~5), P8, P9. Test P8/P9/P10 occasionally."
+    }
+  ]
+}

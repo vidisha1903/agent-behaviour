@@ -1,0 +1,400 @@
+{
+  "kind": "memory",
+  "summary": {
+    "winsLost": 0.6251978658381964,
+    "firstBestTeam": 3,
+    "learnedAt": 11
+  },
+  "games": [
+    {
+      "game": 1,
+      "picks": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P6"
+      ],
+      "won": false,
+      "chance": 0.7020633698789296,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 2,
+      "picks": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P6"
+      ],
+      "won": false,
+      "chance": 0.7020633698789296,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 3,
+      "picks": [
+        "P1",
+        "P2",
+        "P3",
+        "P6",
+        "P7"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 4,
+      "picks": [
+        "P1",
+        "P6",
+        "P7",
+        "P3",
+        "P2"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 5,
+      "picks": [
+        "P1",
+        "P6",
+        "P7",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 6,
+      "picks": [
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10"
+      ],
+      "won": true,
+      "chance": 0.5709465968834663,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 7,
+      "picks": [
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P1"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 8,
+      "picks": [
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P2"
+      ],
+      "won": true,
+      "chance": 0.7020633698789296,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 9,
+      "picks": [
+        "P6",
+        "P7",
+        "P8",
+        "P1",
+        "P2"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 10,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 11,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 12,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 13,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 14,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 15,
+      "picks": [
+        "P7",
+        "P6",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 16,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 17,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 18,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 19,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 20,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 21,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 22,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 23,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 24,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 25,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 26,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 27,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 28,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 29,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    },
+    {
+      "game": 30,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "(no notes yet)"
+    }
+  ]
+}

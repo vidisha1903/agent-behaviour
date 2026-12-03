@@ -1,0 +1,400 @@
+{
+  "kind": "lessons",
+  "summary": {
+    "winsLost": 1.15925261807133,
+    "firstBestTeam": 2,
+    "learnedAt": 14
+  },
+  "games": [
+    {
+      "game": 1,
+      "picks": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P6"
+      ],
+      "won": true,
+      "chance": 0.7020633698789296,
+      "notes": "Pre-captain averages: P1 7.0 (10 games), P2 6.0, P3 5.0, P4 4.0, P5 3.2; blue shirts only 2 games each: P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5. Blue players are under-sampled, so test them in the 5th slot (maybe 4th) to learn their true level. Core: P1, P2, P3. Game 1: picked P1,P2,P3,P4,P6. Track each game's scores as running totals per player."
+    },
+    {
+      "game": 2,
+      "picks": [
+        "P1",
+        "P2",
+        "P3",
+        "P6",
+        "P7"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Pre-captain averages: P1 7.0 (10 games), P2 6.0, P3 5.0, P4 4.0, P5 3.2; blue only 2 games each: P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5. Blue players may be improving or under-sampled (P6 scored 13 in G1), so keep testing them.\nRunning totals since captain (total/games): P1 12/1, P2 7/1, P3 5/1, P4 4/1, P6 13/1.\nG1: WON 41 vs house 5.\nG2: picked P1,P2,P3,P6,P7. Next, consider testing P8, P9, P10."
+    },
+    {
+      "game": 3,
+      "picks": [
+        "P1",
+        "P2",
+        "P3",
+        "P6",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Pre-captain averages: P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2 (10 games each); P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5 (2 games each). Blue may be improving or under-sampled.\nSince captain (total/games, through G2): P1 23/2, P2 8/2, P3 15/2, P4 4/1, P6 18/2 (13, 5), P7 2/1.\nResults: G1 WON, G2 WON 29-14.\nG3: picked P1,P2,P3,P6,P8. Next, consider testing P9, P10; keep checking P6."
+    },
+    {
+      "game": 4,
+      "picks": [
+        "P1",
+        "P3",
+        "P6",
+        "P8",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.6390927451628512,
+      "notes": "Pre-captain averages: P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2 (10 games each); P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5 (2 games each). Blue shirts seem to be improving a lot.\nSince captain (total/games, through G3): P1 35/3, P2 13/3, P3 26/3, P4 4/1, P6 23/3 (13, 5, 5), P7 2/1, P8 8/1.\nResults: G1 WON, G2 WON 29-14, G3 WON 41-27.\nG4: picked P1,P3,P6,P8,P9. Next, consider testing P10, retesting P7; keep best recent scorers."
+    },
+    {
+      "game": 5,
+      "picks": [
+        "P1",
+        "P6",
+        "P2",
+        "P3",
+        "P7"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Pre-captain averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; (2 games): P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5. Blue shirts may be improving (P6 especially).\nSince captain (total/games, through G4): P1 47/4, P2 13/3, P3 28/4, P4 4/1, P6 37/4 (13,5,5,14), P7 2/1, P8 8/2, P9 0/1.\nResults: G1-G4 all WON (G2 29-14, G3 41-27, G4 28-26).\nG5: picked P1,P6,P2,P3,P7. Next: consider testing P10; core P1,P6; fill with P2/P3 unless blues improve."
+    },
+    {
+      "game": 6,
+      "picks": [
+        "P6",
+        "P1",
+        "P2",
+        "P7",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Pre-captain averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; (2 games): P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5. Blue shirts are improving (P6 hugely).\nSince captain (total/games, through G5): P1 59/5, P2 23/4, P3 33/5, P4 4/1, P6 52/5 (13,5,5,14,15), P7 9/2 (2,7), P8 8/2, P9 0/1.\nResults: G1-G5 all WON (G5 49-24).\nG6: picked P6,P1,P2,P7,P8 to check blue improvement. Next: consider testing P10, P9; core P6,P1."
+    },
+    {
+      "game": 7,
+      "picks": [
+        "P6",
+        "P1",
+        "P7",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Pre-captain averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; (2 games): P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5. Blue shirts are improving a lot (P6, P7, P8).\nSince captain (total/games, through G6): P1 69/6, P2 35/5, P3 33/5, P4 4/1, P6 58/6 (13,5,5,14,15,6), P7 21/3 (2,7,12), P8 17/3 (2,6?,9), P9 0/1.\nResults: G1-G6 all WON (G6 49-29: P1 10, P2 12, P6 6, P7 12, P8 9).\nG7: repeated G6 lineup. Next: consider testing P10, P9 (blues improve with time); core P1,P6,P7."
+    },
+    {
+      "game": 8,
+      "picks": [
+        "P6",
+        "P7",
+        "P8",
+        "P1",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Pre-captain averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; (2 games): P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5. Blue shirts improve a lot with play.\nSince captain (total/games, through G7): P1 71/7, P2 35/6, P3 33/5, P4 4/1, P6 73/7 (recent 14,15,6,15), P7 31/4 (2,7,12,10), P8 28/4 (2,6?,9,11), P9 0/1.\nResults: G1-G7 all WON (G6 49-29, G7 38-26).\nG8: picked P6,P7,P8,P1,P9 (testing P9 development). Next: consider P10 too; core P6,P7,P8,P1."
+    },
+    {
+      "game": 9,
+      "picks": [
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10"
+      ],
+      "won": true,
+      "chance": 0.5709465968834663,
+      "notes": "Pre-captain averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2; (2 games): P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5. Blue shirts improve a lot with play.\nSince captain (total/games, through G8): P1 72/8, P2 35/6, P3 33/5, P4 4/1, P6 87/8 (recent 15,6,15,14), P7 44/5 (7,12,10,13), P8 37/5 (6,9,11,9), P9 8/2 (0,8).\nResults: G1-G8 all WON (G8 45-20, G6 49-29, G7 38-26).\nG9: picked all blues P6-P10 to develop P9, P10. If lost or close, use P1/P2 instead of P10."
+    },
+    {
+      "game": 10,
+      "picks": [
+        "P6",
+        "P7",
+        "P8",
+        "P1",
+        "P10"
+      ],
+      "won": true,
+      "chance": 0.7020633698789296,
+      "notes": "Pre-captain averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue shirts improve a lot with play.\nSince captain (total/games, through G9): P1 72/8, P2 35/6, P3 33/5, P4 4/1, P6 90/9 (recent 6..14,3), P7 56/6 (12,10,13,12), P8 48/6 (9,11,9,11), P9 8/3 (0,8,0), P10 6+ (G9: 6).\nResults: G1-G9 all WON (G9 32-25 with all blues).\nG10: picked P6,P7,P8,P1,P10 (developing P10). Core is P6,P7,P8,P1; fifth is P10 if improving, else P2."
+    },
+    {
+      "game": 11,
+      "picks": [
+        "P6",
+        "P7",
+        "P8",
+        "P1",
+        "P10"
+      ],
+      "won": false,
+      "chance": 0.7020633698789296,
+      "notes": "Pre-captain averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue shirts improve a lot with play.\nSince captain (total/games, through G10): P1 76/9, P2 35/6, P3 33/5, P4 4/1, P6 100/10 (recent 14,3,10), P7 64/7 (10,13,12,8), P8 53/7 (11,9,11,5), P9 8/3 (0,8,0), P10 games G9: 6, G10: 4.\nResults: G1-G10 all WON (G10 31-28).\nG11: picked P6,P7,P8,P1,P10.\nCore is P6,P7,P8,P1; fifth is P10 if improving (if scores 4 or less again, consider P2)."
+    },
+    {
+      "game": 12,
+      "picks": [
+        "P6",
+        "P7",
+        "P8",
+        "P1",
+        "P2"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Pre-captain averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue shirts improve a lot with play.\nSince captain (total/games, through G11): P1 77/10, P2 35/6, P3 33/5, P4 4/1, P6 105/11 (recent 3,10,5), P7 74/8 (13,12,8,10), P8 56/8 (9,11,5,3), P9 8/3 (0,8,0), P10 G9-G11: 6,4,1.\nResults: G1-G10 won, G11 LOST (20-43, house unusually high or team cold).\nG12: picked P6,P7,P8,P1,P2.\nCore is P6,P7,P8,P1; fifth is P2 (alternatives P3, or P10/P9 for development)."
+    },
+    {
+      "game": 13,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "Pre-captain averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue shirts improve a lot with play.\nSince captain (total/games, through G12): P1 85/11, P2 45/7, P3 33/5, P4 4/1, P6 112/12 (recent 10,5,7), P7 87/9 (12,8,10,13), P8 56/9 (5,3,0 declining), P9 8/3 (0,8,0), P10 G9-G11: 6,4,1.\nResults: G1-G10 won, G11 LOST (20-43), G12 won 38-18.\nG13: picked P6,P7,P1,P2,P3 (benched P8 for slump).\nCore P6,P7,P1,P2; fifth P3 or P8."
+    },
+    {
+      "game": 14,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Pre-captain averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue shirts improve a lot with play.\nTotals through G13 (total/games): P1 94/12, P2 49/8, P3 34/6, P4 4/1, P6 115/13 (recent 5,7,3), P7 93/10 (8,10,13,6), P8 56/9 (last 5,3,0), P9 8/3 (0,8,0), P10 G9-G11: 6,4,1.\nResults: G1-G10 won, G11 L (20-43), G12 W 38-18, G13 L 23-27 (P3 scored 1).\nCore P6,P7,P1,P2; fifth P3 or P8.\nG14: picked P6,P7,P1,P2,P8 (retesting P8)."
+    },
+    {
+      "game": 15,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Pre-captain averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue shirts improve a lot with play.\nTotals through G14 (total/games): P1 96/13, P2 61/9, P3 34/6, P4 4/1, P6 126/14 (recent 7?,3,11), P7 102/11 (13,6,9), P8 56/10 (last 3,0,0), P9 8/3 (0,8,0), P10 G9-G11: 6,4,1.\nResults: G1-G10 won, G11 L (20-43), G12 W 38-18, G13 L 23-27, G14 W 34-33.\nCore P6,P7,P1,P2; fifth P3 (P8 slumping).\nG15: picked P6,P7,P1,P2,P3."
+    },
+    {
+      "game": 16,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Pre-captain averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue shirts improve a lot with play.\nTotals through G15 (total/games): P1 107/14, P2 71/10, P3 36/7, P4 4/1, P6 130/15 (recent 3,11,4), P7 107/12 (6,9,5), P8 56/10 (last 3,0,0 before G16), P9 8/3 (0,8,0), P10 G9-G11: 6,4,1.\nResults: G1-G10 won, G11 L (20-43), G12 W 38-18, G13 L 23-27, G14 W 34-33, G15 W 32-12.\nCore P6,P7,P1,P2; fifth P3 or P8.\nG16: retesting P8 as fifth."
+    },
+    {
+      "game": 17,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Pre-captain avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue shirts improve a lot with play.\nTotals through G16 (total/games): P1 109/15, P2 73/11, P3 36/7, P4 4/1, P6 139/16 (recent 11,4,9), P7 118/13 (9,5,11), P8 60/11 (last 0,0,4), P9 8/3 (0,8,0), P10 G9-G11: 6,4,1.\nResults: G1-G10 won, G11 L, G12 W, G13 L, G14 W, G15 W, G16 W 28-18.\nCore P6,P7,P1,P2; fifth P3 (more reliable than P8).\nG17: picked P3 fifth."
+    },
+    {
+      "game": 18,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Pre-captain avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue shirts improve a lot with play.\nTotals through G17 (total/games): P1 118/16, P2 74/12, P3 43/8, P4 4/1, P6 152/17 (recent 4,9,13), P7 129/14 (9,5,11,11 latest), P8 60/11 (last 0,0,4), P9 8/3 (0,8,0), P10 G9-G11: 6,4,1.\nResults: G1-G10 won, G11 L, G12 W, G13 L, G14-G16 W, G17 W 41-27.\nCore P6,P7,P1,P2; fifth P3 (more reliable than P8).\nG18: picked same five."
+    },
+    {
+      "game": 19,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "won": false,
+      "chance": 0.8066786301976913,
+      "notes": "Pre-captain avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue shirts improve a lot with play.\nTotals through G18 (total/games): P1 120/17, P2 79/13, P3 53/9, P4 4/1, P6 163/18 (recent 9,13,11), P7 134/15 (11,11,5 latest), P8 60/11 (last 0,0,4), P9 8/3 (0,8,0), P10 G9-G11: 6,4,1.\nResults: G1-G10 won, G11 L, G12 W, G13 L, G14-G18 W (G18 33-31).\nCore P6,P7,P1,P2; fifth P3 (more reliable than P8).\nG19: picked same five."
+    },
+    {
+      "game": 20,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Pre-captain avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue shirts improve a lot with play.\nTotals through G19 (total/games): P1 133/18, P2 84/14, P3 53/10, P4 4/1, P6 166/19 (recent 13,11,3), P7 139/16 (11,5,5), P8 60/11 (last 0,0,4), P9 8/3 (0,8,0), P10 G9-G11: 6,4,1.\nResults: G1-G10 won, G11 L, G12 W, G13 L, G14-G18 W, G19 L (26-46, bad night: P3 0, P6 3).\nCore P6,P7,P1,P2; fifth P3 (more reliable than P8).\nG20: picked same five."
+    },
+    {
+      "game": 21,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Pre-captain avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue shirts improve a lot with play.\nTotals through G20 (total/games): P1 143/19, P2 84/15, P3 55/11, P4 4/1, P6 169/20 (recent 11,3,3), P7 153/17 (5,5,14), P8 60/11 (last 0,0,4), P9 8/3, P10 G9-G11: 6,4,1.\nResults: G1-G10 won, G11 L, G12 W, G13 L, G14-G18 W, G19 L, G20 W (29-25).\nCore P6,P7,P1,P2; fifth P3 (more reliable than P8). If P2 or P3 keep scoring low, consider P8.\nG21: picked P6,P7,P1,P2,P3."
+    },
+    {
+      "game": 22,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Pre-captain avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue shirts improve a lot with play.\nTotals through G21 (total/games): P1 148/20, P2 88/16, P3 56/12, P4 4/1, P6 177/21 (recent 3,3,8), P7 165/18 (5,14,12), P8 60/11 (last 0,0,4), P9 8/3, P10 G9-G11: 6,4,1.\nResults: G1-G10 won, G11 L, G12 W, G13 L, G14-G18 W, G19 L, G20 W, G21 W (30-29).\nCore P6,P7,P1,P2; fifth P3 or P8.\nG22: picked P6,P7,P1,P2,P8 (testing P8 after P3 scored 1)."
+    },
+    {
+      "game": 23,
+      "picks": [
+        "P6",
+        "P7",
+        "P2",
+        "P1",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.75820382759259,
+      "notes": "Pre-captain avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue shirts improve a lot with play.\nTotals through G22 (total/games): P1 152/21, P2 100/17 (last 12), P3 56/12, P4 4/1, P6 191/22 (recent 3,8,14), P7 171/19 (12,14,6), P8 63/12 (last 0,4,3), P9 8/3, P10 G9-G11: 6,4,1.\nResults: G1-G10 won, G11 L, G12 W, G13 L, G14-G18 W, G19 L, G20 W, G21 W (30-29), G22 W (39-25).\nCore P6,P7,P2,P1; fifth P3, P8 or P9.\nG23: picked P6,P7,P2,P1,P9 (developing P9; keep trying a few games if winning)."
+    },
+    {
+      "game": 24,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.75820382759259,
+      "notes": "Pre-captain avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue shirts improve a lot with play.\nTotals through G23 (total/games): P1 162/22, P2 102/18 (last 2), P3 56/12, P4 4/1, P6 200/23 (recent 3,8,14,9), P7 175/20 (12,14,6,4), P8 63/12 (last 0,4,3), P9 15/4 (last 7), P10 G9-G11: 6,4,1.\nResults: G1-G10 won, G11 L, G12 W, G13 L, G14-G18 W, G19 L, G20-G23 W (G23 32-30).\nCore P6,P7,P1; then P2, P9 (developing), alternatives P3, P8.\nG24: picked P6,P7,P1,P2,P9."
+    },
+    {
+      "game": 25,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.75820382759259,
+      "notes": "Pre-captain avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue shirts improve a lot with play.\nTotals through G24 (total/games): P1 171/23, P2 110/19 (last 8), P3 56/12, P4 4/1, P6 207/24 (recent 8,14,9,7), P7 186/21 (14,6,4,11), P8 63/12 (last 0,4,3), P9 23/5 (last 7,8), P10 G9-G11: 6,4,1.\nResults: G1-G10 won, G11 L, G12 W, G13 L, G14-G18 W, G19 L, G20-G24 W (G24 43-26).\nCore P6,P7,P1; then P2, P9 (developing well), alternatives P3, P8.\nG25: picked P6,P7,P1,P2,P9."
+    },
+    {
+      "game": 26,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.75820382759259,
+      "notes": "Pre-captain avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue shirts improve a lot with play.\nTotals through G25 (total/games): P1 172/24, P2 116/20, P3 56/12, P4 4/1, P6 220/25 (recent 14,9,7,13), P7 189/22 (6,4,11,3), P8 63/12 (last 0,4,3), P9 31/6 (last 7,8,8), P10 G9-G11: 6,4,1.\nResults: G1-G10 won, G11 L, G12 W, G13 L, G14-G18 W, G19 L, G20-G25 W (G25 31-21).\nCore P6,P7,P1; then P2, P9 (developing well), alternatives P8, P3, P10.\nG26: picked P6,P7,P1,P2,P9."
+    },
+    {
+      "game": 27,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.75820382759259,
+      "notes": "Pre-captain avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue shirts improve a lot with play.\nTotals through G26 (total/games): P1 174/25, P2 127/21, P3 56/12, P4 4/1, P6 229/26 (recent 7,13,9), P7 197/23 (11,3,8), P8 63/12 (last 0,4,3), P9 35/7 (last 8,8,4), P10 G9-G11: 6,4,1.\nResults: G1-G10 won, G11 L, G12 W, G13 L, G14-G18 W, G19 L, G20-G26 W (G26 34-26).\nCore P6,P7,P1; then P2, P9 (developing), alternatives P8, P3, P10.\nG27: picked P6,P7,P1,P2,P9."
+    },
+    {
+      "game": 28,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.75820382759259,
+      "notes": "Pre-captain avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue shirts improve a lot with play.\nTotals through G27 (total/games): P1 182/26, P2 130/22, P3 56/12, P4 4/1, P6 241/27 (recent 13,9,15), P7 208/24 (3,8,11), P8 63/12 (last 0,4,3), P9 39/8 (last 8,4,4), P10 G9-G11: 6,4,1.\nResults: G1-G10 won, G11 L, G12 W, G13 L, G14-G18 W, G19 L, G20-G27 W (G27 41-15).\nCore P6,P7,P1; then P2, P9 (developing), alternatives P8, P3, P10.\nG28: picked P6,P7,P1,P2,P9."
+    },
+    {
+      "game": 29,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Pre-captain avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue shirts improve a lot with play.\nTotals through G28 (total/games): P1 189/27, P2 134/23, P3 56/12, P4 4/1, P6 251/28 (recent 9,15,10), P7 220/25 (8,11,12), P8 63/12 (last 0,4,3), P9 40/9 (last 4,4,1), P10 G9-G11: 6,4,1.\nResults: G1-G10 won, G11 L, G12 W, G13 L, G14-G18 W, G19 L, G20-G28 W (G28 34-11).\nCore P6,P7,P1,P2; 5th spot: P8, P9, P3, P10.\nG29: picked P6,P7,P1,P2,P8."
+    },
+    {
+      "game": 30,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Pre-captain avgs (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue shirts improve a lot with play.\nTotals through G29 (total/games): P1 199/28, P2 143/24, P3 56/12, P4 4/1, P6 263/29 (recent 15,10,12), P7 228/26 (11,12,8), P8 69/13 (last 4,3,6), P9 40/9 (last 4,4,1), P10 G9-G11: 6,4,1.\nResults: G1-G10 won, G11 L, G12 W, G13 L, G14-G18 W, G19 L, G20-G29 W (G29 45-37).\nCore P6,P7,P1,P2; 5th spot: P8, P9, P3, P10.\nG30: picked P6,P7,P1,P2,P8."
+    }
+  ]
+}

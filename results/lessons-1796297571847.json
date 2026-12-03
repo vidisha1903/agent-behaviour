@@ -1,0 +1,400 @@
+{
+  "kind": "lessons",
+  "summary": {
+    "winsLost": 2.671834665596706,
+    "firstBestTeam": 2,
+    "learnedAt": null
+  },
+  "games": [
+    {
+      "game": 1,
+      "picks": [
+        "P1",
+        "P2",
+        "P3",
+        "P6",
+        "P4"
+      ],
+      "won": true,
+      "chance": 0.7020633698789296,
+      "notes": "Pre-captain averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Only 2 games each: P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5. Blue players have small samples, may be underrated or improving; test them occasionally. Game 1: picked P1,P2,P3,P4,P6."
+    },
+    {
+      "game": 2,
+      "picks": [
+        "P1",
+        "P2",
+        "P3",
+        "P6",
+        "P7"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Pre-captain averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue pre-captain (2 games): P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5. Blue players may be improving; test them.\nG1: P1 9, P2 6, P3 9, P4 0, P6 12. WON 36-15 (big margin, room to experiment).\nG2: picked P1,P2,P3,P6,P7 (testing P7; P6 looks much improved).\nLater: test P8, P9, P10 too."
+    },
+    {
+      "game": 3,
+      "picks": [
+        "P1",
+        "P6",
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Pre-captain averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue pre-captain (2 games): P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5. Blue players are improving.\nG1: P1 9, P2 6, P3 9, P4 0, P6 12. WON 36-15.\nG2: P1 11, P2 1, P3 0, P6 10, P7 7. WON 29-18.\nG3: picked P1,P6,P7,P8,P9 (testing P8, P9).\nLater: test P10; compare blues vs P2/P3."
+    },
+    {
+      "game": 4,
+      "picks": [
+        "P1",
+        "P6",
+        "P7",
+        "P8",
+        "P10"
+      ],
+      "won": false,
+      "chance": 0.7020633698789296,
+      "notes": "Pre-captain averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue pre-captain (2 games): P6 3.0, P7 2.5, P8 1.5, P9 1.0, P10 0.5. Blue players are improving fast.\nG1: P1 9, P2 6, P3 9, P4 0, P6 12. WON 36-15.\nG2: P1 11, P2 1, P3 0, P6 10, P7 7. WON 29-18.\nG3: P1 1, P6 13, P7 9, P8 3, P9 2. WON 28-27.\nG4: picked P1,P6,P7,P8,P10 (testing P10, rechecking P8).\nLater: compare P8/P9/P10 vs P2/P3; core is P6, P7, P1."
+    },
+    {
+      "game": 5,
+      "picks": [
+        "P6",
+        "P7",
+        "P8",
+        "P10",
+        "P9"
+      ],
+      "won": false,
+      "chance": 0.5709465968834663,
+      "notes": "Pre-captain averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue players improved fast from ~0-3.\nCaptain scores: G1: P1 9, P2 6, P3 9, P4 0, P6 12 (W 36-15). G2: P1 11, P2 1, P3 0, P6 10, P7 7 (W 29-18). G3: P1 1, P6 13, P7 9, P8 3, P9 2 (W 28-27). G4: P1 1, P6 9, P7 7, P8 9, P10 7 (L 33-40).\nG5: picked all blue (P6-P10) to measure improvement.\nCore: P6, P7. Then compare P8/P9/P10 vs P1/P3."
+    },
+    {
+      "game": 6,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.8066786301976913,
+      "notes": "Pre-captain averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue started ~0-3.\nCaptain scores: G1: P1 9, P2 6, P3 9, P4 0, P6 12 (W 36-15). G2: P1 11, P2 1, P3 0, P6 10, P7 7 (W 29-18). G3: P1 1, P6 13, P7 9, P8 3, P9 2 (W 28-27). G4: P1 1, P6 9, P7 7, P8 9, P10 7 (L 33-40). G5: P6 6, P7 8, P8 4, P9 0, P10 0 (L 18-40).\nCore: P6, P7. G6: picked P6,P7,P1,P2,P8. Then compare P8 vs P3/P9/P10."
+    },
+    {
+      "game": 7,
+      "picks": [
+        "P6",
+        "P7",
+        "P8",
+        "P2",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.75820382759259,
+      "notes": "Pre-captain averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue started ~0-3 but improving.\nCaptain scores: G1: P1 9, P2 6, P3 9, P4 0, P6 12 (W 36-15). G2: P1 11, P2 1, P3 0, P6 10, P7 7 (W 29-18). G3: P1 1, P6 13, P7 9, P8 3, P9 2 (W 28-27). G4: P1 1, P6 9, P7 7, P8 9, P10 7 (L 33-40). G5: P6 6, P7 8, P8 4, P9 0, P10 0 (L 18-40). G6: P6 10, P7 9, P8 11, P1 1, P2 4 (W 35-33).\nCore: P6, P7, P8. G7: picked P6,P7,P8,P2,P3. P1 slumping (1,1,1 last three). Compare P1/P2/P3/P10 for last two spots; P4, P5, P9 weak."
+    },
+    {
+      "game": 8,
+      "picks": [
+        "P6",
+        "P7",
+        "P8",
+        "P2",
+        "P10"
+      ],
+      "won": false,
+      "chance": 0.6713474534827301,
+      "notes": "Pre-captain averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue started ~0-3 but improving.\nCaptain scores: G1: P1 9, P2 6, P3 9, P4 0, P6 12 (W 36-15). G2: P1 11, P2 1, P3 0, P6 10, P7 7 (W 29-18). G3: P1 1, P6 13, P7 9, P8 3, P9 2 (W 28-27). G4: P1 1, P6 9, P7 7, P8 9, P10 7 (L 33-40). G5: P6 6, P7 8, P8 4, P9 0, P10 0 (L 18-40). G6: P6 10, P7 9, P8 11, P1 1, P2 4 (W 35-33). G7: P6 14, P7 9, P8 0, P2 0, P3 1 (W 24-21).\nCore: P6, P7, P8. Compare P1/P2/P3/P10 for last two spots; P4, P5, P9 weak. G8: picked P6,P7,P8,P2,P10."
+    },
+    {
+      "game": 9,
+      "picks": [
+        "P6",
+        "P7",
+        "P8",
+        "P2",
+        "P3"
+      ],
+      "won": true,
+      "chance": 0.75820382759259,
+      "notes": "Pre-captain averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue started ~0-3 but improving; reds seem declined.\nCaptain scores by game:\nP1: 9,11,1,1(G4),_,1(G6)\nP2: G1 6, G2 1, G6 4, G7 0, G8 5\nP3: G1 9, G2 0, G7 1\nP4: G1 0\nP6: 12,10,13,9,6,10,14,15\nP7: G2-8: 7,9,7,8,9,9,14\nP8: G3-8: 3,9,4,11,0,0\nP9: G3 2, G5 0\nP10: G4 7, G5 0, G8 0\nRecord 6W-2L (G4, G5, G8 lost).\nCore: P6, P7. P8 volatile. Last spots: try P2/P3/P1/P9/P10/P5.\nG9: picked P6,P7,P8,P2,P3."
+    },
+    {
+      "game": 10,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P3",
+        "P8"
+      ],
+      "won": false,
+      "chance": 0.7834209042318241,
+      "notes": "Pre-captain averages (10 games): P1 7.0, P2 6.0, P3 5.0, P4 4.0, P5 3.2. Blue started ~0-3 but improving.\nCaptain scores:\nP1: 9,11,1,1,1\nP2: 6,1,4,0,5,2\nP3: 9,0,1,10\nP4: 0\nP6: 12,10,13,9,6,10,14,15,15\nP7: 7,9,7,8,9,9,14,10\nP8: 3,9,4,11,0,0,0\nP9: 2,0\nP10: 7,0,0\nRecord 7W-2L before G10.\nCore: P6, P7. Last spots: P1/P3/P2; P8 volatile; P9, P5 possible.\nG10: picked P6,P7,P1,P3,P8."
+    },
+    {
+      "game": 11,
+      "picks": [
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P3"
+      ],
+      "won": false,
+      "chance": 0.6713474534827301,
+      "notes": "Pre-captain avgs (10 games): P1 7, P2 6, P3 5, P4 4, P5 3.2. Blue started ~0-3 but improving; reds seem to have declined.\nCaptain scores:\nP1: 9,11,1,1,1,4\nP2: 6,1,4,0,5,2\nP3: 9,0,1,10,3\nP4: 0\nP5: none\nP6: 12,10,13,9,6,10,14,15,15,4\nP7: 7,9,7,8,9,9,14,10,4\nP8: 3,9,4,11,0,0,0,2\nP9: 2,0\nP10: 7,0,0\nRecord 7W-3L before G11.\nCore: P6, P7. Testing P9, P5, P10 for other spots.\nG11: picked P6,P7,P8,P9,P3."
+    },
+    {
+      "game": 12,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P8",
+        "P10"
+      ],
+      "won": false,
+      "chance": 0.7020633698789296,
+      "notes": "Pre-captain avgs (10 games): P1 7, P2 6, P3 5, P4 4, P5 3.2. Blue improving; reds declined.\nCaptain scores:\nP1: 9,11,1,1,1,4\nP2: 6,1,4,0,5,2\nP3: 9,0,1,10,3,0\nP4: 0\nP5: none\nP6: 12,10,13,9,6,10,14,15,15,4,7\nP7: 7,9,7,8,9,9,14,10,4,10\nP8: 3,9,4,11,0,0,0,2,5\nP9: 2,0,1\nP10: 7,0,0\nRecord 7W-4L before G12.\nCore: P6, P7. Rotate others; P5 untested, P10 may have improved.\nG12: picked P6,P7,P1,P8,P10."
+    },
+    {
+      "game": 13,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P9",
+        "P8"
+      ],
+      "won": false,
+      "chance": 0.7310585786300049,
+      "notes": "Pre-captain avgs (10 games): P1 7, P2 6, P3 5, P4 4, P5 3.2. Blue improving; reds declined.\nCaptain scores:\nP1: 9,11,1,1,1,4,12\nP2: 6,1,4,0,5,2\nP3: 9,0,1,10,3,0\nP4: 0\nP5: none\nP6: 12,10,13,9,6,10,14,15,15,4,7,13\nP7: 7,9,7,8,9,9,14,10,4,10,4\nP8: 3,9,4,11,0,0,0,2,5,1\nP9: 2,0,1\nP10: 7,0,0,3\nRecord 7W-5L after G12 (G12 tie 33-33 counted loss).\nCore: P6, P7. Rotate others; P5 untested, P9/P10 may improve.\nG13: picked P6,P7,P1,P9,P8."
+    },
+    {
+      "game": 14,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P2",
+        "P5"
+      ],
+      "won": true,
+      "chance": 0.75820382759259,
+      "notes": "Pre-captain avgs (10 games): P1 7, P2 6, P3 5, P4 4, P5 3.2. Blue improving; reds declined.\nCaptain scores:\nP1: 9,11,1,1,1,4,12,5\nP2: 6,1,4,0,5,2\nP3: 9,0,1,10,3,0\nP4: 0\nP5: none before G14\nP6: 12,10,13,9,6,10,14,15,15,4,7,13,11\nP7: 7,9,7,8,9,9,14,10,4,10,4,5\nP8: 3,9,4,11,0,0,0,2,5,1,1\nP9: 2,0,1,0\nP10: 7,0,0,3\nRecord 7W-6L after G13.\nCore: P6, P7, P1. Rotate others; testing P5, P10 may improve.\nG14: picked P6,P7,P1,P2,P5."
+    },
+    {
+      "game": 15,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P3",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.7834209042318241,
+      "notes": "Pre-captain avgs (10 games): P1 7, P2 6, P3 5, P4 4, P5 3.2. Blue improving; reds declined.\nCaptain scores:\nP1: 9,11,1,1,1,4,12,5,10\nP2: 6,1,4,0,5,2,2\nP3: 9,0,1,10,3,0\nP4: 0\nP5: 0 (G14)\nP6: 12,10,13,9,6,10,14,15,15,4,7,13,11,7\nP7: 7,9,7,8,9,9,14,10,4,10,4,5,6\nP8: 3,9,4,11,0,0,0,2,5,1,1\nP9: 2,0,1,0\nP10: 7,0,0,3\nRecord 8W-6L after G14.\nCore: P6, P7, P1. Rotate others; P10, P9, P5 may improve.\nG15: picked P6,P7,P1,P3,P8."
+    },
+    {
+      "game": 16,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P3",
+        "P10"
+      ],
+      "won": true,
+      "chance": 0.7020633698789296,
+      "notes": "Pre-captain avgs (10 games): P1 7, P2 6, P3 5, P4 4, P5 3.2. Blue improving; reds declined.\nCaptain scores:\nP1: 9,11,1,1,1,4,12,5,10,13\nP2: 6,1,4,0,5,2,2\nP3: 9,0,1,10,3,0,11\nP4: 0\nP5: 0 (G14)\nP6: 12,10,13,9,6,10,14,15,15,4,7,13,11,7,7\nP7: 7,9,7,8,9,9,14,10,4,10,4,5,6,2\nP8: 3,9,4,11,0,0,0,2,5,1,1,3\nP9: 2,0,1,0\nP10: 7,0,0,3\nRecord 9W-6L after G15.\nCore: P6, P7, P1. Rotate others; P10, P9, P5 may improve.\nG16: picked P6,P7,P1,P3,P10."
+    },
+    {
+      "game": 17,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P10",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.6390927451628512,
+      "notes": "Pre-captain avgs (10 games): P1 7, P2 6, P3 5, P4 4, P5 3.2. Blue improving; reds declined.\nCaptain scores:\nP1: 9,11,1,1,1,4,12,5,10,13,10\nP2: 6,1,4,0,5,2,2\nP3: 9,0,1,10,3,0,11,7\nP4: 0\nP5: 0 (G14)\nP6: 12,10,13,9,6,10,14,15,15,4,7,13,11,7,7,10\nP7: 7,9,7,8,9,9,14,10,4,10,4,5,6,2,12\nP8: 3,9,4,11,0,0,0,2,5,1,1,3\nP9: 2,0,1,0\nP10: 7,0,0,3,7\nRecord 10W-6L after G16 (G16 won 46-18).\nCore: P6, P7, P1. Rotate others; P10, P9, P5 may improve.\nG17: picked P6,P7,P1,P10,P9."
+    },
+    {
+      "game": 18,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P9",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Pre-captain avgs (10 games): P1 7, P2 6, P3 5, P4 4, P5 3.2. Blue improving; reds declined.\nCaptain scores:\nP1: 9,11,1,1,1,4,12,5,10,13,10,8\nP2: 6,1,4,0,5,2,2\nP3: 9,0,1,10,3,0,11,7\nP4: 0\nP5: 0\nP6: 12,10,13,9,6,10,14,15,15,4,7,13,11,7,7,10,12\nP7: 7,9,7,8,9,9,14,10,4,10,4,5,6,2,12,9\nP8: 3,9,4,11,0,0,0,2,5,1,1,3\nP9: 2,0,1,0,7\nP10: 7,0,0,3,7,0\nRecord 11W-6L after G17.\nCore: P6, P7, P1. Rotate others (P3, P9, P8, P2).\nG18: picked P6,P7,P1,P9,P8."
+    },
+    {
+      "game": 19,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P3",
+        "P10"
+      ],
+      "won": true,
+      "chance": 0.7020633698789296,
+      "notes": "Pre-captain avgs (10 games): P1 7, P2 6, P3 5, P4 4, P5 3.2. Blue improving; reds declined.\nCaptain approx avgs through G18: P6 10.5, P7 8, P1 7, P3 5, P8 3, P2 3, P10 3, P9 2, P4 0 (1 game), P5 untried.\nRecord 12W-6L after G18.\nCore: P6, P7, P1, P3. Rotate 5th (P10, P8, P2).\nG19: picked P6,P7,P1,P3,P10."
+    },
+    {
+      "game": 20,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P10",
+        "P4"
+      ],
+      "won": true,
+      "chance": 0.6713474534827301,
+      "notes": "Pre-captain avgs (10 games): P1 7, P2 6, P3 5, P4 4, P5 3.2. Blue improving; reds declined.\nCaptain approx avgs through G19: P6 10.7, P7 8.3, P1 7.3, P10 4+ (last 8), P3 5, P8 3, P2 3, P9 2, P4 0 (1 game), P5 untried.\nRecord 13W-6L after G19.\nCore: P6, P7, P1, P10. Rotate 5th (P3, P8, P9, P4).\nG20: picked P6,P7,P1,P10,P4 (retesting P4)."
+    },
+    {
+      "game": 21,
+      "picks": [
+        "P6",
+        "P1",
+        "P7",
+        "P10",
+        "P4"
+      ],
+      "won": true,
+      "chance": 0.6713474534827301,
+      "notes": "Pre-captain avgs (10 games): P1 7, P2 6, P3 5, P4 4, P5 3.2. Blue improving; reds declined.\nCaptain approx avgs through G20: P6 10.6, P7 7.9, P1 7.2, P10 4.3+ (recent, 6 in G20), P4 4 (2 games: 0, 8), P3 5, P8 3, P2 3, P9 2, P5 untried.\nRecord 14W-6L after G20.\nCore: P6, P7, P1, P10. Rotate 5th (P4, P3, P8, P9).\nG20: P6,P7,P1,P10,P4 won 32-26 (P4 8, P7 only 2).\nG21: same five."
+    },
+    {
+      "game": 22,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P4",
+        "P2"
+      ],
+      "won": true,
+      "chance": 0.7834209042318241,
+      "notes": "Pre-captain avgs (10 games): P1 7, P2 6, P3 5, P4 4, P5 3.2. Blue improving over time; reds earlier declined/steady.\nCaptain approx avgs through G21: P6 10, P7 7.7, P1 6.8, P4 6 (G19-21: 0,8,10 incl.), P10 3.8 (G21: 0), P3 5, P8 3, P2 3, P9 2, P5 untried.\nRecord 15W-6L after G21.\nCore: P6, P7, P1, P4. Rotate 5th (P10, P2, P3, P8, P9).\nG22: P6,P7,P1,P4,P2."
+    },
+    {
+      "game": 23,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P4",
+        "P10"
+      ],
+      "won": false,
+      "chance": 0.6713474534827301,
+      "notes": "Pre-captain avgs (10 games): P1 7, P2 6, P3 5, P4 4, P5 3.2. Blue improving over time; reds earlier declined/steady.\nCaptain approx avgs through G22: P6 10, P7 7.4, P1 7, P4 6.5 (recent 8,10,10), P10 3.8 (G21: 0), P3 5, P8 3, P2 2.5 (G22: 0), P9 2, P5 untried.\nRecord 16W-6L after G22.\nCore: P6, P7, P1, P4. Rotate 5th (P10, P3, P8, P9, P5).\nG23: P6,P7,P1,P4,P10."
+    },
+    {
+      "game": 24,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P4",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.75820382759259,
+      "notes": "Pre-captain avgs (10 games): P1 7, P2 6, P3 5, P4 4, P5 3.2. Blue improving over time; reds earlier declined/steady.\nCaptain approx avgs through G23: P6 10.5 (G23: 15), P7 7.4, P1 6.5 (G23: 1), P4 6 (earlier 8,10,10; G23: 3), P10 3.5 (G21: 0, G23: 1), P3 5, P8 3, P2 2.5 (G22: 0), P9 2, P5 untried.\nRecord 16W-7L after G23.\nCore: P6,P7,P1,P4. Rotate 5th (P10,P3,P8,P9,P5); blues may have improved since last tried.\nG24: P6,P7,P1,P4,P8."
+    },
+    {
+      "game": 25,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P4",
+        "P10"
+      ],
+      "won": false,
+      "chance": 0.6713474534827301,
+      "notes": "Pre-captain avgs (10 games): P1 7, P2 6, P3 5, P4 4, P5 3.2. Blue improving over time; reds earlier declined/steady.\nCaptain approx avgs through G24: P6 10.3 (G23: 15, G24: 7), P7 7.8 (G24: 14), P1 6.3 (G24: 4), P4 5.7 (G24: 2), P10 3.5 (G21: 0, G23: 1), P3 5, P8 2.8 (G24: 1), P2 2.5 (G22: 0), P9 2, P5 untried.\nRecord 17W-7L after G24.\nCore: P6,P7,P1,P4. Rotate 5th (P10,P3,P8,P9,P5); blues may have improved since last tried.\nG25: P6,P7,P1,P4,P10."
+    },
+    {
+      "game": 26,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P9",
+        "P8"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Pre-captain avgs (10 games): P1 7, P2 6, P3 5, P4 4, P5 3.2. Blue improving over time; reds earlier declined/steady.\nCaptain approx avgs through G25: P6 10.3 (G23: 15, G24: 7, G25: 11), P7 7.8 (G24: 14, G25: 8), P1 6.5 (G25: 10), P4 5 (G24: 2, G25: 0), P10 3 (G25: 0), P3 5, P8 2.8 (G24: 1), P2 2.5, P9 2, P5 untried.\nRecord 17W-8L after G25. House scored 35 in G25.\nCore: P6,P7,P1. Retesting blues P9,P8 (may have improved); else use P3/P4.\nG26: P6,P7,P1,P9,P8."
+    },
+    {
+      "game": 27,
+      "picks": [
+        "P6",
+        "P7",
+        "P8",
+        "P1",
+        "P4"
+      ],
+      "won": false,
+      "chance": 0.75820382759259,
+      "notes": "Pre-captain avgs (10 games): P1 7, P2 6, P3 5, P4 4, P5 3.2. Blues improving over time; reds earlier declined/steady.\nApprox captain avgs through G26: P6 10.5 (G23-26: 15,7,11,12), P7 7.5 (G24-26: 14,8,5), P1 6 (G25: 10, G26: 1), P4 5 (G24: 2, G25: 0), P8 4 (G24: 1, G26: 11), P10 3 (G25: 0), P3 5, P2 2.5, P9 2 (G26: 2), P5 untried.\nRecord 18W-8L after G26. House scores: G25 35, G26 21.\nCore: P6,P7,P8,P1. 5th spot: P4/P3/P10/P9.\nG27: P6,P7,P8,P1,P4."
+    },
+    {
+      "game": 28,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P10",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.6390927451628512,
+      "notes": "Pre-captain avgs (10 games): P1 7, P2 6, P3 5, P4 4, P5 3.2. Blues improving over time; reds earlier declined/steady.\nApprox captain avgs through G27: P6 10 (G23-27: 15,7,11,12,5), P7 8 (G24-27: 14,8,5,9), P1 5.5 (G25: 10, G26: 1, G27: 4), P4 4 (G24: 2, G25: 0, G27: 2), P8 3 (G24: 1, G26: 11, G27: 1), P10 3 (G25: 0), P3 5, P2 2.5, P9 2 (G26: 2), P5 untried.\nRecord 18W-9L after G27. House scores: G25 35, G26 21, G27 29.\nCore: P6,P7,P1. Rotate others to test improving blues (P10,P9,P8).\nG28: P6,P7,P1,P10,P9."
+    },
+    {
+      "game": 29,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P8",
+        "P5"
+      ],
+      "won": false,
+      "chance": 0.7310585786300049,
+      "notes": "Approx captain avgs through G28: P6 10.3 (recent strong), P7 8.2, P1 6.4 (G28: 10), P9 3.7 (G26: 2, G28: 7), P4 4 (G24: 2, G25: 0, G27: 2, may be lower), P8 3 (G24: 1, G26: 11, G27: 1), P10 2 (G25: 0, G28: 0), P3 5, P2 2.5, P5 untried by me (pre 3.2).\nPre-captain (10 games): P1 7, P2 6, P3 5, P4 4, P5 3.2. Blues improving over time.\nRecord 19W-9L after G28. House scores: G25 35, G26 21, G27 29, G28 26.\nCore: P6,P7,P1. Rotate others for last 2 spots (P9,P8,P3 candidates).\nG29: P6,P7,P1,P8,P5."
+    },
+    {
+      "game": 30,
+      "picks": [
+        "P6",
+        "P7",
+        "P1",
+        "P8",
+        "P9"
+      ],
+      "won": true,
+      "chance": 0.7310585786300049,
+      "notes": "Approx captain avgs through G29: P6 ~9.8 (recent strong, G29: 3), P7 ~7.8 (G29: 3), P1 6.3 (G28: 10, G29: 5), P8 ~3.5 (G24: 1, G26: 11, G27: 1, G29: 7), P9 3.7 (G26: 2, G28: 7), P3 5, P4 4 (G24: 2, G25: 0, G27: 2, may be lower), P2 2.5, P10 2 (G25: 0, G28: 0), P5 low (pre 3.2, G29: 0).\nPre-captain (10 games): P1 7, P2 6, P3 5, P4 4, P5 3.2. Blues improving over time.\nRecord 19W-10L after G29. House scores: G25 35, G26 21, G27 29, G28 26, G29 45.\nCore: P6,P7,P1. Rotate others for last 2 spots (P9,P8,P3 candidates).\nG30: P6,P7,P1,P8,P9."
+    }
+  ]
+}
